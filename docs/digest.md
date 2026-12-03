@@ -1,7 +1,7 @@
 # Radar SAP - 03/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 35 notizie (32 da leggere) da 20/21 fonti attive.
+Ultime 24h: 34 notizie (29 da leggere) da 20/21 fonti attive.
 
 ## AI, Dati & Analytics
 
@@ -13,14 +13,18 @@ Ultime 24h: 35 notizie (32 da leggere) da 20/21 fonti attive.
 - [Da monitorare] [Bluestonex macht SAP-KI-Innovationen in Workshops erlebbar](https://e3mag.com/de/bluestonex-macht-sap-ki-innovationen-in-workshops-erlebbar) - _E-3 Magazine (EN)_ (rilevanza 52) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Bluestonex+macht+SAP-KI-Innovationen+Workshops+erlebbar&sortBy=%22date_posted%22)
 - [Da monitorare] [How a BDC Discovery Workshop turns data and AI ambition into a value-led adoption plan](https://community.sap.com/t5/technology-blog-posts-by-sap/how-a-bdc-discovery-workshop-turns-data-and-ai-ambition-into-a-value-led/ba-p/14531083) - _SAP Community - Technology blogs_ (rilevanza 46) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=How+BDC+Discovery+Workshop+turns+data+and+ambition+into&sortBy=%22date_posted%22)
 
+## Basis, HANA & Operations
+
+- [Da monitorare] [How SAP Cloud ALM CSA Decides When and How to Run Checks](https://community.sap.com/t5/technology-blog-posts-by-sap/how-sap-cloud-alm-csa-decides-when-and-how-to-run-checks/ba-p/14534640) - _SAP Community - Technology blogs_ (rilevanza 52) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=How+SAP+Cloud+ALM+CSA+Decides+When+and+How&sortBy=%22date_posted%22)
+- [Da monitorare] [Mastering AMDP Performance Tracing in SAP: The Ultimate Guide to Transaction AMDP_UTILS](https://community.sap.com/t5/technology-blog-posts-by-members/mastering-amdp-performance-tracing-in-sap-the-ultimate-guide-to-transaction/ba-p/14533563) - _SAP Community - blog dei membri_ (rilevanza 50) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Mastering+AMDP+Performance+Tracing+SAP+The+Ultimate+Guide+Transaction&sortBy=%22date_posted%22)
+- [Da monitorare] [How Alert Notifications Work in SAP Cloud ALM Configuration & Security Analysis](https://community.sap.com/t5/technology-blog-posts-by-sap/how-alert-notifications-work-in-sap-cloud-alm-configuration-amp-security/ba-p/14534588) - _SAP Community - Technology blogs_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=How+Alert+Notifications+Work+SAP+Cloud+ALM+Configuration+Security&sortBy=%22date_posted%22)
+-  [Geheimzutat: Transformationsfähigkeit – Fallstudie bei toom Baumärkte](https://e3mag.com/de/geheimzutat-transformationsfaehigkeit-fallstudie-bei-toom-baumaerkte) - _E-3 Magazine (EN)_ (rilevanza 36) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Geheimzutat+Transformationsf%C3%A4higkeit+Fallstudie+bei+toom+Baum%C3%A4rkte&sortBy=%22date_posted%22)
+
 ## S/4HANA & Clean Core
 
 - **[Da leggere]** [SAP Fiori UI Testing with Int4 Suite: Record, Automate and Validate End-to-End](https://int4.com/sap-fiori-ui-testing-int4-suite) - _Int4 Blog_ (rilevanza 84) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Fiori+Testing+with+Int4+Suite+Record+Automate+and&sortBy=%22date_posted%22)
 - **[Da leggere]** [Resulting IT delivers AI Accelerated Data Migration for Discovery Silver's Greenfield S/4HANA Implementation](https://sapinsider.org/articles/resulting-it-delivers-ai-accelerated-data-migration-for-discovery-silver-s) - _SAPinsider_ (rilevanza 78) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Resulting+delivers+Accelerated+Data+Migration+for+Discovery+Silver+Greenfield&sortBy=%22date_posted%22)
 - **[Da leggere]** [Consolidating Your Daily SAP ABAP Diagnostics with CoreScope v1.0.1, your Companion for SAP ABAP](https://community.sap.com/t5/technology-blog-posts-by-members/consolidating-your-daily-sap-abap-diagnostics-with-corescope-v1-0-1-your/ba-p/14533167) - _SAP Community - blog dei membri_ (rilevanza 74) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Consolidating+Your+Daily+SAP+ABAP+Diagnostics+with+CoreScope+v1.0.1&sortBy=%22date_posted%22)
-- **[Da leggere]** [Setting Up ILM for Business Partner Blocking in S/4HANA Public Cloud](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/setting-up-ilm-for-business-partner-blocking-in-s-4hana-public-cloud/ba-p/14532398) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Setting+ILM+for+Business+Partner+Blocking+S%2F4HANA+Public+Cloud&sortBy=%22date_posted%22)
-- **[Da leggere]** [One Reference Topic for Journal Entry Configuration](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/one-reference-topic-for-journal-entry-configuration/ba-p/14528950) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=One+Reference+Topic+for+Journal+Entry+Configuration&sortBy=%22date_posted%22)
-- **[Da leggere]** [Preliminary What’s New Information for SAP S/4HANA Cloud Public Edition 2702](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/preliminary-what-s-new-information-for-sap-s-4hana-cloud-public-edition/ba-p/14532594) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Preliminary+What+New+Information+for+SAP+S%2F4HANA+Cloud+Public&sortBy=%22date_posted%22)
 
 ## BTP & Integrazione
 
@@ -35,7 +39,6 @@ Ultime 24h: 35 notizie (32 da leggere) da 20/21 fonti attive.
 ## Security & GRC
 
 - [Da monitorare] [SAP Security in 2026: Limited-Access Flaws, Patch Backlogs, Cloud Ownership Gaps](https://sapinsider.org/map/sap-security-in-2026-limited-access-flaws-patch-backlogs-cloud-ownership-gaps) - _SAPinsider_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Security+2026+Limited-Access+Flaws+Patch+Backlogs+Cloud+Ownership&sortBy=%22date_posted%22)
--  [Reverse Journal Entries Not Working? Three Authorization Issues to Check](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/reverse-journal-entries-not-working-three-authorization-issues-to-check/ba-p/14528983) - _SAP Community - ERP blogs_ (rilevanza 38) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Reverse+Journal+Entries+Not+Working+Three+Authorization+Issues+Check&sortBy=%22date_posted%22)
 
 ## Supply Chain & Logistica
 
