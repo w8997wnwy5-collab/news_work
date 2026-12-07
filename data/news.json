@@ -2,6 +2,648 @@
  "schema": 1,
  "items": [
   {
+   "id": "03c3d9fc21238c61",
+   "titolo": "How to Read an ABAP Short Dump in ST22: A Practical 5-Step Method",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/how-to-read-an-abap-short-dump-in-st22-a-practical-5-step-method/ba-p/14537251",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T16:29:08+00:00",
+   "sommario": "A simple 5-step order for reading an ABAP short dump in ST22: find the right dump, read the runtime error, use the error analysis, locate the failing statement and check the variables.",
+   "autore": "ERPClimb",
+   "categorie": [
+    "tech_ops"
+   ],
+   "match": [
+    "abap"
+   ],
+   "score": 30,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Read+ABAP+Short+Dump+ST22+Practical+5-Step+Method&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "f9b1ab11e49021dd",
+   "titolo": "Understanding Agent Harness: Powering Enterprise AI Agents with SAP Business AI",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/understanding-agent-harness-powering-enterprise-ai-agents-with-sap-business/ba-p/14537237",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T15:59:46+00:00",
+   "sommario": "Introduction AI is moving from chatbots that answer questions to agents that reason, plan, call enterprise systems and complete business tasks. Many teams assume the recipe is simple: pick a strong LLM, write a good prompt, and you have an agent. In practice, the model is only one part. What turns it into something dependable is the layer wrapped around it, often called the agent harness . This post explains what a…",
+   "autore": "RanjeetKr",
+   "categorie": [
+    "ai_data"
+   ],
+   "match": [
+    "business ai"
+   ],
+   "score": 36,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Understanding+Agent+Harness+Powering+Enterprise+Agents+with+SAP+Business&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "d5af2799fd647899",
+   "titolo": "Build for the Audit Before You Build the System: Lessons From Adapting a Certified SAP Child Support System for Illinois",
+   "url": "https://erp.today/build-for-the-audit-before-you-build-the-system-lessons-from-adapting-a-certified-sap-child-support-system-for-illinois",
+   "fonte": "ERP Today",
+   "fonte_id": "erp_today",
+   "tipo_fonte": "press",
+   "pubblicato": "2026-12-07T15:28:14+00:00",
+   "sommario": "Ashutosh Kumar explains how Illinois adapted Florida's federally certified SAP child support system to its own laws and processes. Requirements traceability, dependency analysis, and restraint about what to change shaped the work. The post Build for the Audit Before You Build the System: Lessons From Adapting a Certified SAP Child Support System for Illinois appeared first on ERP Today .",
+   "autore": "Ashutosh Kumar",
+   "categorie": [
+    "security"
+   ],
+   "match": [
+    "audit"
+   ],
+   "score": 32,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Build+for+the+Audit+Before+You+Build+the+System&sortBy=%22date_posted%22",
+   "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "2402ca868778b327",
+   "titolo": "Breaking AI on the Weekend (So We Don't Break Production on Monday)",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/breaking-ai-on-the-weekend-so-we-don-t-break-production-on-monday/ba-p/14537202",
+   "fonte": "SAP Community - Technology blogs",
+   "fonte_id": "sap_community_tech",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T14:57:49+00:00",
+   "sommario": "Field notes from a Basis & Platform Architect stress-testing multi-agent AI—and what it actually means for SAP BTP and Joule.",
+   "autore": "matx3",
+   "categorie": [
+    "ai_data",
+    "btp_integration",
+    "tech_ops"
+   ],
+   "match": [
+    "btp",
+    "joule",
+    "basis"
+   ],
+   "score": 92,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Breaking+the+Weekend+Don+Break+Production+Monday&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "072fc939542fcc6a",
+   "titolo": "Incident description is empty for CALM Integration suite alerts in snow",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/incident-description-is-empty-for-calm-integration-suite-alerts-in-snow/ba-p/14537192",
+   "fonte": "SAP Community - Technology blogs",
+   "fonte_id": "sap_community_tech",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T14:48:38+00:00",
+   "sommario": "Scenario You have configured Integration & Exception Monitoring in SAP Integration Suite and integrated it with SAP Cloud ALM for Operations . When an alert is triggered in Cloud ALM, an incident is automatically created in ServiceNow (SNOW) . Problem Although the incident is successfully created in ServiceNow, the Service Name and Service Type fields are not populated in the incident description.",
+   "autore": "chirup0312",
+   "categorie": [
+    "tech_ops",
+    "btp_integration"
+   ],
+   "match": [
+    "integration suite",
+    "cloud alm",
+    "monitoring"
+   ],
+   "score": 78,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Incident+description+empty+for+CALM+Integration+suite+alerts+snow&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "7aee49d4d80f00e0",
+   "titolo": "Down Payment Invoice Processing in SAP S/4HANA Cloud Public Edition (7S7)",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/down-payment-invoice-processing-in-sap-s-4hana-cloud-public-edition-7s7/ba-p/14536733",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T14:07:27+00:00",
+   "sommario": "An end-to-end walkthrough of scope item 7S7 — Sell from Stock with Down Payment Processing in SAP S/4HANA Cloud Public Edition. A down payment invoice lets you bill a percentage of the order value upfront, before goods ship, while keeping revenue deferred on the balance sheet until delivery. The demo covers the full cycle: configuration, sales order creation, DPI billing, accounting journal entries, delivery, final…",
+   "autore": "Sean_Zhang",
+   "categorie": [
+    "s4hana"
+   ],
+   "match": [
+    "s/4hana"
+   ],
+   "score": 70,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Down+Payment+Invoice+Processing+SAP+S%2F4HANA+Cloud+Public+Edition&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "bc507b7fe97f6487",
+   "titolo": "Keeping SAP’s Background Processes Running",
+   "url": "https://news.sap.com/2026/12/redwood-keeps-sap-background-processes-running",
+   "fonte": "SAP News Center",
+   "fonte_id": "sap_news_center",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T12:15:00+00:00",
+   "sommario": "Available on SAP Store, Redwood Software's RunMyJobs orchestrates the background processes that large, complex SAP environments depend on.",
+   "autore": "Andreia Bessa",
+   "categorie": [
+    "altro"
+   ],
+   "match": [],
+   "score": 30,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Keeping+SAP+Background+Processes+Running&sortBy=%22date_posted%22",
+   "link_sap_help": "https://www.sap.com/products.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "5becbea8c5f6db71",
+   "titolo": "The time AI saved developers didn't disappear. It moved to review (1/2)",
+   "url": "https://diginomica.com/time-ai-saved-developers-didnt-disappear-moved-review-1of2",
+   "fonte": "diginomica",
+   "fonte_id": "diginomica",
+   "tipo_fonte": "press",
+   "pubblicato": "2026-12-07T12:10:11+00:00",
+   "sommario": "Almost half of developers now spend at least four hours a week managing AI - reviewing, correcting and re-prompting its output. Atlassian's Avani Prabhakar explains how the company's State of DX report shows where the time AI saved has gone.",
+   "autore": "Avani Prabhakar",
+   "categorie": [
+    "altro"
+   ],
+   "match": [],
+   "score": 22,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+time+saved+developers+didn+disappear.+moved+review+1%2F2&sortBy=%22date_posted%22",
+   "link_sap_help": "https://www.sap.com/products.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "12362314fcc1e456",
+   "titolo": "Regulated Electronic Invoices in Intercompany Processes with SAP Document and Reporting Compliance",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/regulated-electronic-invoices-in-intercompany-processes-with-sap-document/ba-p/14537066",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T11:10:54+00:00",
+   "sommario": "How do country-specific electronic invoice requirements impact Intercompany processes? This blog provides an overview of the three Intercompany process variants, their interaction with SAP Document and Reporting Compliance (SAP DRC), and the options and limitations customers should be aware of today.",
+   "autore": "mert_turan",
+   "categorie": [
+    "altro"
+   ],
+   "match": [],
+   "score": 26,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Regulated+Electronic+Invoices+Intercompany+Processes+with+SAP+Document+and&sortBy=%22date_posted%22",
+   "link_sap_help": "https://www.sap.com/products.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "e3ee908454976432",
+   "titolo": "How to Analyze Commitment Changes in SAP S/4HANA Cloud Public Edition",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/how-to-analyze-commitment-changes-in-sap-s-4hana-cloud-public-edition/ba-p/14526918",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T10:52:54+00:00",
+   "sommario": "Understanding why a commitment value has changed can be important when reviewing procurement-related budget consumption in SAP S/4HANA Cloud Public Edition. The Display Line Items in General Ledger app provides a detailed view of commitment postings and their history. By combining this information with change logs from purchase orders, you can trace how commitment values evolve over time. This blog post walks…",
+   "autore": "Alina_Yousuf",
+   "categorie": [
+    "s4hana",
+    "finance",
+    "logistics"
+   ],
+   "match": [
+    "s/4hana",
+    "general ledger",
+    "procurement"
+   ],
+   "score": 80,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Analyze+Commitment+Changes+SAP+S%2F4HANA+Cloud+Public+Edition&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "7726ae83b83e28c2",
+   "titolo": "Stateful and Stateless Events: Understanding the lifecycle of an event situation",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/stateful-and-stateless-events-understanding-the-lifecycle-of-an-event/ba-p/14537034",
+   "fonte": "SAP Community - Technology blogs",
+   "fonte_id": "sap_community_tech",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T10:00:21+00:00",
+   "sommario": "Learn about Stateful and Stateless events, the classification that determines how SAP Cloud ALM handles events: identifying when a problem begins, how it evolves, and when it ends.",
+   "autore": "Syril",
+   "categorie": [
+    "tech_ops"
+   ],
+   "match": [
+    "cloud alm"
+   ],
+   "score": 42,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Stateful+and+Stateless+Events+Understanding+the+lifecycle+event+situation&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "0db6c3464a337853",
+   "titolo": "Smarter Baseline Management for Professional Services Projects in SAP S/4HANA",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/smarter-baseline-management-for-professional-services-projects-in-sap-s/ba-p/14526138",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T09:52:16+00:00",
+   "sommario": "Accidental baseline overwrites in Professional Services Projects are a real risk — and SAP has addressed it head-on. With the redesigned Manage Projects app (F8336), the Update Baseline option has been intentionally removed from the project screen to prevent unintentional clicks by Project Managers. But the capability is far from gone. It has been reimagined as a controlled, schedulable background job within the…",
+   "autore": "Harish_Gour",
+   "categorie": [
+    "s4hana"
+   ],
+   "match": [
+    "s/4hana"
+   ],
+   "score": 70,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Smarter+Baseline+Management+for+Professional+Services+Projects+SAP+S%2F4HANA&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "d733a72034cb2cc5",
+   "titolo": "How to Configure Follow-Up Item Status for Solution Orders",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/how-to-configure-follow-up-item-status-for-solution-orders/ba-p/14535924",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T09:30:12+00:00",
+   "sommario": "Introduction When you release service-related items in a solution order, the system creates follow-up service orders and service contracts. By default, the items in these service contracts and service orders have the Released status, even when you or your teams still need to process them for business reasons. As of SAP S/4HANA Cloud Public Edition 2702, the new configuration activity Define Item Status of Follow-Up…",
+   "autore": "Wei",
+   "categorie": [
+    "s4hana"
+   ],
+   "match": [
+    "s/4hana"
+   ],
+   "score": 76,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Configure+Follow-Up+Item+Status+for+Solution+Orders&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "7e12fbb56582ccf6",
+   "titolo": "Einheitlich, elektronisch, fehlerfrei",
+   "url": "https://e3mag.com/de/einheitlich-elektronisch-fehlerfrei",
+   "fonte": "E-3 Magazine (EN)",
+   "fonte_id": "e3mag",
+   "tipo_fonte": "press",
+   "pubblicato": "2026-12-07T09:00:00+00:00",
+   "sommario": "Das Konsensmitteilungsverfahren dient der Vereinheitlichung und Vereinfachung der Meldewege. Im Interview erklärt FIS-Experte Andre Weis, worauf es ankommt – von gesetzlichen Anforderungen bis zu Risiken manueller Prozesse. Der Beitrag Einheitlich, elektronisch, fehlerfrei erschien zuerst auf E3-Magazin .",
+   "autore": "E3-Magazin",
+   "categorie": [
+    "altro"
+   ],
+   "match": [],
+   "score": 22,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Einheitlich+elektronisch+fehlerfrei&sortBy=%22date_posted%22",
+   "link_sap_help": "https://www.sap.com/products.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "8efd2922805f1b35",
+   "titolo": "Unlocking Legacy Closed Data Management with SAP Business Data Cloud for Corporate SMEs",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/unlocking-legacy-closed-data-management-with-sap-business-data-cloud-for/ba-p/14535919",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T08:55:43+00:00",
+   "sommario": "Introduction: The Hidden Challenge of Cloud ERP Migration Not Talked About Enough Cloud ERP adoption is accelerating as organizations seek to modernize their business operations, improve agility, and embrace data-driven decision-making. For small and mid-sized enterprises (SMEs), migrating from legacy ERP systems to Cloud ERP is an important step towards digital transformation. During ERP transformations, some key…",
+   "autore": "NaliniPati",
+   "categorie": [
+    "ai_data"
+   ],
+   "match": [
+    "business data cloud"
+   ],
+   "score": 46,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Unlocking+Legacy+Closed+Data+Management+with+SAP+Business+Data&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "d49e9632694efca1",
+   "titolo": "Letting an AI agent near your ABAP system? A 6-point safety checklist",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/letting-an-ai-agent-near-your-abap-system-a-6-point-safety-checklist/ba-p/14536975",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T08:35:58+00:00",
+   "sommario": "AI agents can now work with ABAP through SAP's official ADT MCP server. Here is a practical 6-point checklist to adopt it safely, built on SAP's safety-by-default design.",
+   "autore": "ERPClimb",
+   "categorie": [
+    "ai_data",
+    "tech_ops"
+   ],
+   "match": [
+    "abap",
+    "ai agent"
+   ],
+   "score": 46,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Letting+agent+near+your+ABAP+system+6-point+safety+checklist&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "57f237f7658e5e4a",
+   "titolo": "The ABAP Cloud Developer Trial is gone: how to keep learning ABAP Cloud for free",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/the-abap-cloud-developer-trial-is-gone-how-to-keep-learning-abap-cloud-for/ba-p/14536974",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T08:34:34+00:00",
+   "sommario": "SAP has retired the ABAP Cloud Developer Trial. Here is what is confirmed, and a 4-step plan to keep learning ABAP Cloud for free.",
+   "autore": "ERPClimb",
+   "categorie": [
+    "btp_integration",
+    "tech_ops"
+   ],
+   "match": [
+    "abap cloud",
+    "abap"
+   ],
+   "score": 64,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+ABAP+Cloud+Developer+Trial+gone+how+keep+learning&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/btp",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "d15340d7268bc2ce",
+   "titolo": "Two-Tier ERP with SAP S/4HANA: Deployment Models, Master Data Realities and Business Archetypes",
+   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/two-tier-erp-with-sap-s-4hana-deployment-models-master-data-realities-and/ba-p/14528221",
+   "fonte": "SAP Community - ERP blogs",
+   "fonte_id": "sap_community_erp",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T08:08:03+00:00",
+   "sommario": "An intro to running headquarters and subsidiaries on different cloud tiers — and what it takes to make them work together. A snapshot from 2026.",
+   "autore": "Thorsten_Seegers",
+   "categorie": [
+    "s4hana"
+   ],
+   "match": [
+    "s/4hana"
+   ],
+   "score": 74,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Two-Tier+ERP+with+SAP+S%2F4HANA+Deployment+Models+Master+Data&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "246c896f34dbbff7",
+   "titolo": "SAP Expands Finance Leadership Roles of Sebastian Behrendt and Alexandra Steiger",
+   "url": "https://news.sap.com/2026/12/sap-expands-finance-leadership-roles-of-sebastian-behrendt-and-alexandra-steiger",
+   "fonte": "SAP News Center",
+   "fonte_id": "sap_news_center",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T08:00:00+00:00",
+   "sommario": "WALLDORF — Changes within Global Finance and Administration will be effective February 2027.",
+   "autore": "SAP News",
+   "categorie": [
+    "finance"
+   ],
+   "match": [
+    "2027",
+    "finance"
+   ],
+   "score": 52,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Expands+Finance+Leadership+Roles+Sebastian+Behrendt+and+Alexandra&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "00f7bbef0b250254",
+   "titolo": "Harvest now, decrypt later: what post-quantum cryptography means for your SAP landscape",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/harvest-now-decrypt-later-what-post-quantum-cryptography-means-for-your-sap/ba-p/14536765",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T07:24:37+00:00",
+   "sommario": "Encrypted SAP traffic can be recorded today and decrypted later. Here is what SAP already ships for post-quantum protection in S/4HANA, HANA and CommonCryptoLib.",
+   "autore": "Mukund_Kshirsagar",
+   "categorie": [
+    "s4hana",
+    "tech_ops"
+   ],
+   "match": [
+    "s/4hana",
+    "hana"
+   ],
+   "score": 74,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Harvest+now+decrypt+later+what+post-quantum+cryptography+means+for&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "3e448f994161f964",
+   "titolo": "Green on the Dashboard, Ready in Reality? 12 Signals of SAP S/4HANA Readiness",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/green-on-the-dashboard-ready-in-reality-12-signals-of-sap-s-4hana-readiness/ba-p/14534565",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T07:03:34+00:00",
+   "sommario": "Drawing on 26+ years of enterprise technology, SAP delivery, multi-cloud operations and customer success leadership, I explore 12 critical transformation readiness signals that conventional status reports may overlook, and how SAP Business AI, Joule Studio, BTP and evidence-based governance can help bridge the gap between reported progress and actual readiness.",
+   "autore": "vikramramdev",
+   "categorie": [
+    "ai_data",
+    "s4hana",
+    "btp_integration"
+   ],
+   "match": [
+    "btp",
+    "joule",
+    "s/4hana",
+    "business ai"
+   ],
+   "score": 90,
+   "livello": "must",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Green+the+Dashboard+Ready+Reality+Signals+SAP+S%2F4HANA+Readiness&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "5f4dc63f919dfa73",
+   "titolo": "Discovering IBM watsonx Orchestrate AI Agents in SAP LeanIX with a Custom Discovery Connector",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/discovering-ibm-watsonx-orchestrate-ai-agents-in-sap-leanix-with-a-custom/ba-p/14533333",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T06:36:03+00:00",
+   "sommario": "AI agents are appearing faster than architecture teams can track them. This post shows how I used the SAP LeanIX Custom Discovery Connector to automatically discover IBM watsonx Orchestrate agents and add them to the LeanIX inventory as AI Agent fact sheets.",
+   "autore": "jdtrivedi",
+   "categorie": [
+    "ai_data",
+    "logistics"
+   ],
+   "match": [
+    "ai agent",
+    "inventory"
+   ],
+   "score": 46,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Discovering+IBM+watsonx+Orchestrate+Agents+SAP+LeanIX+with+Custom&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "43bdfce22dfea0ac",
+   "titolo": "Using Database Explorer to View, Analyze and Download Data from SAP Datasphere Objects",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/using-database-explorer-to-view-analyze-and-download-data-from-sap/ba-p/13757347",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T06:08:09+00:00",
+   "sommario": "This article describes how to use Database Explorer to view/analyze/download the data from SAP datasphere objects such as relational datasets/graphical views etc. using database analysis user.",
+   "autore": "NilimaRodrigues06",
+   "categorie": [
+    "ai_data"
+   ],
+   "match": [
+    "datasphere"
+   ],
+   "score": 54,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Using+Database+Explorer+View+Analyze+and+Download+Data+from&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "a62b59a1c91e5df9",
+   "titolo": "All for One realisiert 200. SAP-S/4-Hana-Conversion bei Pester Pac Automation",
+   "url": "https://e3mag.com/de/all-for-one-realisiert-200-sap-s-4-hana-conversion-bei-pester-pac-automation",
+   "fonte": "E-3 Magazine (EN)",
+   "fonte_id": "e3mag",
+   "tipo_fonte": "press",
+   "pubblicato": "2026-12-07T06:00:00+00:00",
+   "sommario": "All for One hat den Verpackungsmaschinenhersteller Pester Pac Automation bei der Umstellung von SAP ECC auf SAP S/4 Hana begleitet. Der Go-live erfolgte im Januar 2026 nach 14 Monaten Projektlaufzeit und markiert die 200. produktive S/4-Hana-Conversion des IT-Dienstleisters. Für die Migration nutzte Pester Pac Automation das SAP Business Transformation Center, mit dem sich die zu […] Der Beitrag All for One…",
+   "autore": "E3-Magazin",
+   "categorie": [
+    "s4hana",
+    "tech_ops"
+   ],
+   "match": [
+    "conversion",
+    "ecc",
+    "hana"
+   ],
+   "score": 52,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=All+for+One+realisiert+200.+SAP-S%2F4-Hana-Conversion+bei+Pester+Pac&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "94d364e624e91f8c",
+   "titolo": "Helping Build India’s Future with Inclusive Social Impact Investments",
+   "url": "https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments",
+   "fonte": "SAP News Center",
+   "fonte_id": "sap_news_center",
+   "tipo_fonte": "official",
+   "pubblicato": "2026-12-07T05:15:00+00:00",
+   "sommario": "SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills that help drive inclusive growth at scale.",
+   "autore": "Bettina Wunderle",
+   "categorie": [
+    "altro"
+   ],
+   "match": [],
+   "score": 30,
+   "livello": "info",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Helping+Build+India+Future+with+Inclusive+Social+Impact+Investments&sortBy=%22date_posted%22",
+   "link_sap_help": "https://www.sap.com/products.html",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
+   "id": "f055ed12fe65246f",
+   "titolo": "Inside SAP Datasphere: Where Does Your Data Actually Go?",
+   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/inside-sap-datasphere-where-does-your-data-actually-go/ba-p/14532662",
+   "fonte": "SAP Community - blog dei membri",
+   "fonte_id": "sap_community_members",
+   "tipo_fonte": "community",
+   "pubblicato": "2026-12-07T03:30:00+00:00",
+   "sommario": "Part 2: Understanding Replication, Remote Tables, Local Tables, CDC, and Data Persistence.",
+   "autore": "suryacreatx",
+   "categorie": [
+    "ai_data"
+   ],
+   "match": [
+    "datasphere"
+   ],
+   "score": 54,
+   "livello": "watch",
+   "vendor": null,
+   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Inside+SAP+Datasphere+Where+Does+Your+Data+Actually&sortBy=%22date_posted%22",
+   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
+   "visto_il": "2026-12-07T16:53:25+00:00",
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
+  },
+  {
    "id": "024b61e772a9c168",
    "titolo": "Before an AI agent migrates your custom code: three checks in your own system",
    "url": "https://community.sap.com/t5/technology-blog-posts-by-members/before-an-ai-agent-migrates-your-custom-code-three-checks-in-your-own/ba-p/14536681",
@@ -19,13 +661,13 @@
     "s/4hana",
     "ai agent"
    ],
-   "score": 74,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Before+agent+migrates+your+custom+code+three+checks+your&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-06T16:35:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "efa732c977e1cebe",
@@ -41,13 +683,13 @@
     "altro"
    ],
    "match": [],
-   "score": 26,
+   "score": 22,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Cash+and+Liquidity+Management+Derivation+Liquidity+Items+from+Flow&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-06T14:19:05+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "adc1ce0c92dad593",
@@ -63,13 +705,13 @@
     "altro"
    ],
    "match": [],
-   "score": 26,
+   "score": 22,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+SAP+Stack+Simplified&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-06T14:19:05+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f7d5d025edbb5af2",
@@ -95,7 +737,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Manufacturing+Order+Revaluation+Actual+Cost+Rates+SAP+S%2F4HANA+Cloud&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "7540c9ce71f56e91",
@@ -121,7 +763,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Joule+Understanding+the+Basics&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "466eabbfb019094d",
@@ -143,7 +785,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Attackers+batter+open+source+medical+record+system+day+after&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "6d19c1c1c80a8646",
@@ -165,7 +807,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=CoreScope+v1.0.1+Step-by-Step+Setup+Non-Prod+Guardrails+Plugin+Configuration+Guide&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1364bf96d2cb444b",
@@ -216,7 +858,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=ChatGPT+SAP+Integration+Connect+OpenAI+ChatGPT+ECC+and+S%2F4HANA&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "76521e3b1fc1a300",
@@ -240,7 +882,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Managing+Unbilled+Revenue+SAP+Cloud+ERP+Configuration-Based+Approach&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "695db754f6b3dc6f",
@@ -262,7 +904,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Onapsis+Agentic+Gateway&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "3dcf8ad33b3dfcba",
@@ -287,7 +929,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Connect+Any+Agent+SAP+Securely+SAP+MCP+Server+Demo&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "046e5cb1d8c35df2",
@@ -309,7 +951,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Beyond+the+Efficiency+Promise+The+Real+Cost+LLM-Based+Code&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1aec372a647713a5",
@@ -331,7 +973,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Reportedly+Preparing+Cut+Least+000+Positions&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "03a95d10442f7aad",
@@ -353,7 +995,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=After+SAP+GitHub+Incident+Security+Experts+Outline+Practical+Steps&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-05T14:14:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "ec14679f90365789",
@@ -373,13 +1015,13 @@
     "s/4hana",
     "threat"
    ],
-   "score": 74,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=NSA+Urges+Faster+Switch+Quantum-Resistant+Cryptography+After+Findings&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "6e9f05bfd76afc33",
@@ -397,13 +1039,13 @@
    "match": [
     "joule"
    ],
-   "score": 58,
+   "score": 54,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Learn+how+reduce+Use+Case+Development+cost+using+Joule&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9439fbbfbddcd299",
@@ -419,13 +1061,13 @@
     "altro"
    ],
    "match": [],
-   "score": 20,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Taulia+Reports+2026+Growth+Tools+and+Markets+Expand&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "28c631855a2efe94",
@@ -441,13 +1083,13 @@
     "altro"
    ],
    "match": [],
-   "score": 20,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=DXC+Ties+SAP+Partner+Agent+Race+Win+Problem-First+Approach&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "deb47a5bbdb73e77",
@@ -463,13 +1105,13 @@
     "altro"
    ],
    "match": [],
-   "score": 22,
+   "score": 18,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Job+Scheduling+Service+Sync+Async+Choosing+the+Right&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e195228ebe94f9e8",
@@ -485,13 +1127,13 @@
     "s4hana"
    ],
    "match": [],
-   "score": 30,
+   "score": 26,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Rose+Krieger+Breaks+the+Product+Lifecycle+Mold+with+SAP&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "353a1a3578a3a0ed",
@@ -507,13 +1149,13 @@
     "altro"
    ],
    "match": [],
-   "score": 22,
+   "score": 18,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+for+Defense+Deploy-to-Redeploy+Idea+Whose+Time+Has+Come&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1a5ff78b3a701710",
@@ -531,13 +1173,13 @@
    "match": [
     "fp&a"
    ],
-   "score": 34,
+   "score": 30,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Why+Headless+Agentic+Planning+Needs+Platform+Not+Just+LLM&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "368eba0a595779db",
@@ -557,13 +1199,13 @@
     "s/4hana",
     "mrp"
    ],
-   "score": 76,
+   "score": 72,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=MRP+Planner+Guide+Manage+Material+Coverage+F0251A+SAP+S%2F4HANA&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1bdbd5d44a74dc2b",
@@ -581,35 +1223,13 @@
    "match": [
     "s/4hana"
    ],
-   "score": 66,
+   "score": 62,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+S%2F4HANA+Cloud+Private+Edition+AI-Assisted+Creation+Business+Partner&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "b55470b7424669fc",
-   "titolo": "Eine gute Idee nach der anderen",
-   "url": "https://e3mag.com/de/eine-gute-idee-nach-der-anderen-2",
-   "fonte": "E-3 Magazine (EN)",
-   "fonte_id": "e3mag",
-   "tipo_fonte": "press",
-   "pubblicato": "2026-12-04T09:38:46+00:00",
-   "sommario": "SAP-Chef Christian Klein ist ein fleißiger Arbeiter. SAP ist im Bemühen um KI-Innovationen unermüdlich. Aber ergeben die Ideen zusammengenommen noch Sinn? Wer orchestriert die Ideen für die Bestandskunden? Der Beitrag Eine gute Idee nach der anderen erschien zuerst auf E3-Magazin .",
-   "autore": "Peter M. Färbinger, E3-Magazin",
-   "categorie": [
-    "altro"
-   ],
-   "match": [],
-   "score": 18,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Eine+gute+Idee+nach+der+anderen&sortBy=%22date_posted%22",
-   "link_sap_help": "https://www.sap.com/products.html",
-   "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "125f971bb0c86cef",
@@ -628,13 +1248,13 @@
     "manufacturing",
     "procurement"
    ],
-   "score": 34,
+   "score": 30,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+MDG+Embedding+Governance+into+Material+BOM+Management&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/supply-chain",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e45a6599c5632e5d",
@@ -659,7 +1279,7 @@
     "s/4hana",
     "abap"
    ],
-   "score": 92,
+   "score": 88,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Performance+Analysis+for+RAP+Applications+and+Fiori+Apps&sortBy=%22date_posted%22",
@@ -683,13 +1303,13 @@
    "match": [
     "odata"
    ],
-   "score": 34,
+   "score": 30,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Sales+Order+APIs+OData+Framework+Capabilities+Relevant+for+Order&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f64e06e7a519e753",
@@ -707,7 +1327,7 @@
    "match": [
     "odata"
    ],
-   "score": 30,
+   "score": 26,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Sales+Order+APIs+OData+Capabilities+What+Changed+Compared+OData&sortBy=%22date_posted%22",
@@ -729,13 +1349,13 @@
     "altro"
    ],
    "match": [],
-   "score": 22,
+   "score": 18,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Deviating+Account+Assignments+Rentable+Objects+Nutshell&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "69a55a2a30ea49c0",
@@ -760,35 +1380,13 @@
     "monitoring",
     "performance"
    ],
-   "score": 92,
+   "score": 88,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=From+Symptom+Root+Cause+Performance+Analysis+with+the+Technical&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "29927e35ec806226",
-   "titolo": "UiPath Cartographer macht Unternehmensprozesse transparent",
-   "url": "https://e3mag.com/de/uipath-cartographer-macht-unternehmensprozesse-transparent",
-   "fonte": "E-3 Magazine (EN)",
-   "fonte_id": "e3mag",
-   "tipo_fonte": "press",
-   "pubblicato": "2026-12-04T06:00:00+00:00",
-   "sommario": "UiPath erweitert seine Automatisierungsplattform um Cartographer, ein Tool zur Erstellung und Pflege dynamischer Prozesslandkarten. Die Lösung bündelt bislang verstreutes Prozesswissen, Dokumente, Regeln und Ausnahmen in einer zentralen, governancegesteuerten Übersicht. Unternehmen können damit Optimierungspotenziale identifizieren und die Grundlage für KI-Agenten, Workflows und Automatisierungen schaffen.…",
-   "autore": "E3-Magazin",
-   "categorie": [
-    "altro"
-   ],
-   "match": [],
-   "score": 18,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=UiPath+Cartographer+macht+Unternehmensprozesse+transparent&sortBy=%22date_posted%22",
-   "link_sap_help": "https://www.sap.com/products.html",
-   "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1ec8e11fe9d43301",
@@ -806,13 +1404,13 @@
    "match": [
     "on-premise"
    ],
-   "score": 30,
+   "score": 26,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=RAP+Unmanaged+Scenario+with+CRUD+Implementations&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "13334f4893097648",
@@ -830,13 +1428,13 @@
    "match": [
     "clean core"
    ],
-   "score": 64,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=More+SAP+Customers+Are+Moving+Cloud+ERP+but+Delayed&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f47574df80b34fdd",
@@ -856,13 +1454,13 @@
     "integration suite",
     "maintenance"
    ],
-   "score": 74,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Modernizing+legacy+integration+infrastructure+with+SAP+Integration+Suite&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "50efe0f8cbdadc1c",
@@ -880,13 +1478,13 @@
    "match": [
     "2027"
    ],
-   "score": 30,
+   "score": 26,
    "livello": "info",
    "vendor": "figaf",
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Figaf+Weekly+Plan+2027+new+pricing+SAP+webinars+and&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T16:23:57+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "5473d3e1e235480d",
@@ -902,13 +1500,13 @@
     "altro"
    ],
    "match": [],
-   "score": 20,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=After+SAP+GitHub+Incident+Security+Experts+Outline+Practical+Steps&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "218b4350c14450e2",
@@ -926,13 +1524,13 @@
    "match": [
     "payroll"
    ],
-   "score": 34,
+   "score": 30,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=USDA+Selected+SAP+for+Federal+Payroll+Modernization&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "c00cf1c6f8491603",
@@ -948,13 +1546,13 @@
     "altro"
    ],
    "match": [],
-   "score": 20,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Emissions+Data+After+COP31+Green+Ledger+and+CBAM&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "28c28a69885b60bf",
@@ -973,13 +1571,13 @@
     "employee central",
     "payroll"
    ],
-   "score": 52,
+   "score": 48,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+BMC+Enhanced+Control-M+Enable+Connectivity+with+SAP+ECP&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1efe116cb996582a",
@@ -995,13 +1593,13 @@
     "altro"
    ],
    "match": [],
-   "score": 20,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Eight+European+Companies+Including+SAP+Present+Joint+Industrial+Projects&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f27cb4bdd573ccb8",
@@ -1019,7 +1617,7 @@
    "match": [
     "ai agent"
    ],
-   "score": 38,
+   "score": 34,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Should+You+Build+Agent+Framework+for+Getting+Right&sortBy=%22date_posted%22",
@@ -1047,13 +1645,13 @@
     "business data cloud",
     "performance"
    ],
-   "score": 66,
+   "score": 62,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Maximizing+Value+with+SAP+Analytics+Cloud+The+Power+Continuous&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "32cdee07bd7b6a2b",
@@ -1103,7 +1701,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Serrala+named+Notable+Vendor+analyst+overview+cross-border+B2B+payments&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "80e4693b2a2d6476",
@@ -1128,7 +1726,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Managing+and+Protecting+Business+Data+Graphs+with+API+artifacts&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1f1d99a88c7b0f38",
@@ -1154,7 +1752,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Handling+Custom+Fields+and+Data+Source+Extensions+During+SAP&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "291d3206ccadae2b",
@@ -1178,7 +1776,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+S%2F4HANA+Cloud+Public+Edition+2608.4+Final+What+New&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "d5cc9ad81255ec6b",
@@ -1200,7 +1798,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Cloud+Appliance+Library+Changes+for+Public+Users+from&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "967cf25604f4aced",
@@ -1226,7 +1824,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Contract-level+netting+accrued%2F+deferred+revenue+across+billing+elements+Professional&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e2a846e55e0ae508",
@@ -1250,7 +1848,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Sechs+Retail-Trends+f%C3%BCr+2027&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "13866975ea1bd14d",
@@ -1272,7 +1870,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Years+Certified+Built+for+What+Next+Entel+Evolution+SAP&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "0359a8fff5d30440",
@@ -1296,7 +1894,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Updated+FAQs+Overhead+Accounting&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "d7cd46ca4ff64caf",
@@ -1322,7 +1920,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Customizing+SSAM+Custom+Persona+Names&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/supply-chain",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "4d6fe28aeda4ace8",
@@ -1346,7 +1944,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Syntax+F%C3%BCnf+KI-Trends+f%C3%BCr+2027&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "eb5a8a024e69bd95",
@@ -1368,7 +1966,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=COP31+After+Antalya+the+Economy+Leads&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "905c040e2ccc03cc",
@@ -1390,7 +1988,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=ATR+Software+verbindet+SAP+mit+der+Fertigung&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "01c9c7aa87c53189",
@@ -1414,7 +2012,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=All+for+One+f%C3%BCr+SAP-Transformation+ausgezeichnet&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/supply-chain",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "3293111933204401",
@@ -1458,7 +2056,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Security+oder+die+verwundbare+Herzkammer&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9a6b89104aac1c80",
@@ -1482,7 +2080,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Der+%C3%9Cberlebensplan+Ein+F%C3%BCnf-Punkte-Plan+f%C3%BCr+das+SAP+S%2F4+Hana&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "5d8aa0cefbd489b0",
@@ -1504,7 +2102,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Process+Integration+mit+n8n&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "ff29f73f4fdd7b99",
@@ -1557,7 +2155,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=May+Find+the+Perfect+Gift+But+Trusted+Brands+Still&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "68d0e20dd0594376",
@@ -1583,7 +2181,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+are+SAP+customers+building+mobile+apps+today+and&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "53846714c2f1f3e7",
@@ -1655,7 +2253,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Geheimzutat+Transformationsf%C3%A4higkeit+Fallstudie+bei+toom+Baum%C3%A4rkte&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-12-03T09:25:13+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "49fa6bd907932e44",
@@ -1682,7 +2280,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Mastering+AMDP+Performance+Tracing+SAP+The+Ultimate+Guide+Transaction&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-12-03T09:25:13+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "29eef76c4fc1d5fc",
@@ -1707,7 +2305,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+SAP+Cloud+ALM+CSA+Decides+When+and+How&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-12-03T09:25:13+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "013e97d5b15736ca",
@@ -1731,7 +2329,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Alert+Notifications+Work+SAP+Cloud+ALM+Configuration+Security&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-12-03T09:25:13+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "0d93fa68981d08d8",
@@ -1803,7 +2401,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Completing+the+integration+layer+Introducing+SAP+Managed+File+Transfer&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-04T05:51:58+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "72f716385f26aa98",
@@ -1827,7 +2425,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Intent-based+development&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "2e5e10590d151d06",
@@ -2017,7 +2615,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Getting+Joule+Work+and+Joule+Studio+Live+with+SAP-Managed&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "bcc3bad634a95ed1",
@@ -2111,7 +2709,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Fiori+Testing+with+Int4+Suite+Record+Automate+and&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1682120c23cb7713",
@@ -2136,7 +2734,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Bluestonex+macht+SAP-KI-Innovationen+Workshops+erlebbar&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "695810681d5848bf",
@@ -2160,7 +2758,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Spoiler+futuro+del+lavoro+gi%C3%A0+qui&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "2f6d0f21b45d6333",
@@ -2182,7 +2780,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Colleagues+Four+Paws+Assistance+Dogs+SAP&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9c45eb22ba56018b",
@@ -2229,7 +2827,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+API+Management+Series+Part+First+Hands-On+Experience&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "c8402e6b2aaf78dc",
@@ -2256,7 +2854,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Handling+LOB+and+Long-Text+Fields+for+SAP+Datasphere+Extraction&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-12-03T04:50:52+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e9f6570f206121a8",
@@ -2666,7 +3264,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+Systems+Behind+the+Mission+USDA+Takes+Generational+Challenge&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-12-01T23:43:53+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "da8438d9913ea18c",
@@ -3011,7 +3609,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Onventis+integriert+Kaunt+f%C3%BCr+automatisierte+Rechnungsverarbeitung&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-01T23:43:53+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "c823408acb2f1eca",
@@ -3235,7 +3833,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Event+Mesh+queue+monitoring+stop+silent+message+build-up&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-12-01T23:43:53+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1b665568790804fe",
@@ -3376,7 +3974,7 @@
     "s4hana"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Keynotes+SAPinsider+Copenhagen+Put+Controls+Ahead+Agents&sortBy=%22date_posted%22",
@@ -3400,7 +3998,7 @@
    "match": [
     "rise with sap"
    ],
-   "score": 54,
+   "score": 52,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=What+Cloud+Architecture+Advisor+Actually+Does+and+Why+Matters&sortBy=%22date_posted%22",
@@ -3429,7 +4027,7 @@
     "financial",
     "sac"
    ],
-   "score": 72,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAC+Integration+with+Portfolio+Management+Writing+Back+Pull+Planning&sortBy=%22date_posted%22",
@@ -3457,7 +4055,7 @@
     "data warehouse",
     "warehouse"
    ],
-   "score": 48,
+   "score": 46,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=You+Don+Need+Tool+Audit+Your+Approvals&sortBy=%22date_posted%22",
@@ -3479,7 +4077,7 @@
     "altro"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Model+company+for+Partners+Accelerate+Delivery+Build+Differentiation+and&sortBy=%22date_posted%22",
@@ -3505,7 +4103,7 @@
     "s/4hana",
     "manufacturing"
    ],
-   "score": 72,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=What+New+SAP+S%2F4HANA+Cloud+Public+Edition+2608.4+HFC7&sortBy=%22date_posted%22",
@@ -3533,13 +4131,13 @@
     "integration suite",
     "maintenance"
    ],
-   "score": 82,
+   "score": 80,
    "livello": "must",
    "vendor": "int4",
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Automated+SAP+Integration+Suite+Migrations+How+automate+almost+work&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "6062b2d2c6b86537",
@@ -3558,7 +4156,7 @@
     "on-premise",
     "inventory"
    ],
-   "score": 42,
+   "score": 40,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Push+data+into+SAP+LeanIX+via+Custom+Discovery+Connector&sortBy=%22date_posted%22",
@@ -3582,13 +4180,13 @@
    "match": [
     "sap gui"
    ],
-   "score": 20,
+   "score": 18,
    "livello": "info",
    "vendor": "int4",
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+SAP+business+agent+that+already+has+the+right&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e18d793dd36bd9ba",
@@ -3606,7 +4204,7 @@
    "match": [
     "financial"
    ],
-   "score": 28,
+   "score": 26,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Changing+Financial+Advice+and+What+Means+for+Your&sortBy=%22date_posted%22",
@@ -3630,7 +4228,7 @@
    "match": [
     "performance"
    ],
-   "score": 26,
+   "score": 24,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Offshore+Done+Right+Practitioner+Toolkit+Performance+and+KPIs&sortBy=%22date_posted%22",
@@ -3654,13 +4252,13 @@
    "match": [
     "procurement"
    ],
-   "score": 30,
+   "score": 28,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+SAP+Store+Private+Offers+Changed+the+Way+SCT&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/supply-chain",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "efc1e285c23e1939",
@@ -3680,7 +4278,7 @@
     "s/4hana",
     "transport"
    ],
-   "score": 72,
+   "score": 70,
    "livello": "must",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Transport+Business+Roles+Manage+User+Assignments+Across+Systems&sortBy=%22date_posted%22",
@@ -3704,7 +4302,7 @@
    "match": [
     "datasphere"
    ],
-   "score": 46,
+   "score": 44,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Replacing+Function+Modules+SAP+Datasphere+with+Custom+SQL+Functions&sortBy=%22date_posted%22",
@@ -3728,7 +4326,7 @@
    "match": [
     "analytics cloud"
    ],
-   "score": 34,
+   "score": 32,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Scripting+Data+Upload+Starter+SAP+Analytics+Cloud+Three+Lifecycle&sortBy=%22date_posted%22",
@@ -3753,7 +4351,7 @@
     "btp",
     "api management"
    ],
-   "score": 64,
+   "score": 62,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+API+Management+Series+Part+Understanding+the+Basics+Through&sortBy=%22date_posted%22",
@@ -3780,7 +4378,7 @@
     "basis",
     "monitoring"
    ],
-   "score": 64,
+   "score": 62,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=AI-powered+SAP+Basis+operations+SAP+BTP+Part+trend+analysis&sortBy=%22date_posted%22",
@@ -3805,7 +4403,7 @@
     "datasphere",
     "business data cloud"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Working+with+Geographic+Coordinate+Location+Details+Business+Data+Cloud&sortBy=%22date_posted%22",
@@ -3833,7 +4431,7 @@
     "conversion",
     "ecc"
    ],
-   "score": 66,
+   "score": 64,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Beyond+SAP+Transformation+Agents+What+Still+Determines+the+Speed&sortBy=%22date_posted%22",
@@ -3857,7 +4455,7 @@
    "match": [
     "cloud alm"
    ],
-   "score": 28,
+   "score": 26,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Blog+How+test+cases+are+translated+SAP+Cloud+ALM&sortBy=%22date_posted%22",
@@ -3881,7 +4479,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Part+Setting+the+S%2F4HANA+Cloud+Public+Edition+Integration+with&sortBy=%22date_posted%22",
@@ -3905,7 +4503,7 @@
    "match": [
     "ecc"
    ],
-   "score": 30,
+   "score": 28,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+ECC+Cloud+ERP+Transition+Acceleration+via+SAP-Managed+Integration&sortBy=%22date_posted%22",
@@ -3927,7 +4525,7 @@
     "altro"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Create+Sales+Orders+AI-Assisted+Extraction+F8947+Using+BADI+for&sortBy=%22date_posted%22",
@@ -3954,7 +4552,7 @@
     "cloud alm",
     "monitoring"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Ein+Prompt+statt+vieler+Klicks+Der+Dashboard+Generation+Agent&sortBy=%22date_posted%22",
@@ -3978,7 +4576,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Under+the+Hood+SAP+S%2F4HANA+Data+Replication+via+CDI&sortBy=%22date_posted%22",
@@ -4002,7 +4600,7 @@
    "match": [
     "finance"
    ],
-   "score": 30,
+   "score": 28,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Finance+Automation+Where+Saves+Time+and+Where+Can+Backfire&sortBy=%22date_posted%22",
@@ -4024,13 +4622,13 @@
     "btp_integration"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Wie+KI-tauglich+ist+das+SAP-%C3%96kosystem&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "b0452fb1bd0e1104",
@@ -4046,7 +4644,7 @@
     "altro"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Web+Security+Musings+Can+See+Password+Developer+Tools.+HTTPS&sortBy=%22date_posted%22",
@@ -4070,7 +4668,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Profitability+Reporting+for+EPM+Projects+How+Attribution+Works+and&sortBy=%22date_posted%22",
@@ -4092,13 +4690,13 @@
     "altro"
    ],
    "match": [],
-   "score": 22,
+   "score": 20,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+SAP+Helping+Accelerate+India+Growth&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9b0d56f7d7b7a0c9",
@@ -4114,7 +4712,7 @@
     "btp_integration"
    ],
    "match": [],
-   "score": 22,
+   "score": 20,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Create+Complete+Subscription+from+Solution+Order&sortBy=%22date_posted%22",
@@ -4136,7 +4734,7 @@
     "altro"
    ],
    "match": [],
-   "score": 18,
+   "score": 16,
    "livello": "info",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Check+SAP+Signavio+Switched+for+You&sortBy=%22date_posted%22",
@@ -4160,7 +4758,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 68,
+   "score": 66,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Configure+Purchase+Requisition+Workflow+and+Email+Notification+SAP&sortBy=%22date_posted%22",
@@ -4184,7 +4782,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Configure+Purchase+Order+Workflow+and+Email+Notification+SAP&sortBy=%22date_posted%22",
@@ -4208,13 +4806,13 @@
    "match": [
     "financial"
    ],
-   "score": 30,
+   "score": 28,
    "livello": "info",
    "vendor": "avantra",
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Achieving+Compliance+from+Ground+Cloud+Avantra+and+Rev-Trac+Partner&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "7a0edc6cc0035768",
@@ -4232,7 +4830,7 @@
    "match": [
     "s/4hana"
    ],
-   "score": 62,
+   "score": 60,
    "livello": "watch",
    "vendor": null,
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Increase+the+Task+List+Limit+Inbox+Beyond+100&sortBy=%22date_posted%22",
@@ -4405,7 +5003,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=trasporto+italiano+accelera.+gestione+operativa+deve+fare+stesso&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-27T14:57:10+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "39584c995dd78b46",
@@ -4500,7 +5098,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Mastering+CBAM+Compliance+What+SAP+Latest+Release+Means+for&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-27T14:57:10+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "56f6e9cc623aaca0",
@@ -4546,7 +5144,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Building+Your+First+Agentic+Use+Case+New+Whitepaper+Offers&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-27T14:57:10+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "cde3c5d6952a62d8",
@@ -4698,7 +5296,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SNP+beschleunigt+SAP-Transformationen+mit+Kyano+Lorna&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-11-27T14:57:10+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "a18de9903670fe2f",
@@ -4982,7 +5580,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Gen+guida+rivoluzione+dello+shopping+basato+sull+quasi+met%C3%A0&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-26T15:03:37+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "21698845d9d368e1",
@@ -5004,7 +5602,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+and+planqc+Bring+Quantum+Computing+into+Business+Processes&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-26T15:03:37+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "4f71c360e0e23c81",
@@ -5380,7 +5978,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Figaf+Weekly+Easy+build.+Easy+make+mess&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-27T14:57:10+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "2e83a4d31bba54b8",
@@ -5750,7 +6348,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Changing+the+First+Job+Why+Youth+Employment+Belongs+Every&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-25T15:30:06+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "c0ae3993278cf71d",
@@ -5972,7 +6570,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Security+Reflections+and+Predictions+for+2027&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-25T15:30:06+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "a46b1b453d4e0f00",
@@ -6355,7 +6953,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+the+Atlas+Copco+Group+Makes+Skills+Visible+Throughout&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-11-24T15:45:35+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f11b771ce787b58f",
@@ -6401,7 +6999,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Less+Code+More+Context+How+Reshaping+the+Developer+Role&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-24T15:45:35+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "26a58a8380c8124d",
@@ -6826,7 +7424,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+monitor+SAP+API+Management+proxies+and+certificates&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-24T15:45:35+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f492b41a5c933d36",
@@ -6969,7 +7567,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+rafforza+competenze+per+trasformazioni+verso+SAP+Cloud+ERP&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-23T19:29:07+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "d9db9b3e67549a1b",
@@ -7162,7 +7760,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+SAP+Store+Certification+Turns+into+Customer+Trust+for&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-23T15:53:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "0570aaf0ca949e8d",
@@ -7210,7 +7808,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Italia+riceve+Pirelli+Digital+Transformation+Supplier+Award+2026&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-11-23T15:53:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "fd700cab69fc0e9a",
@@ -7356,7 +7954,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Interview+with+Sindhu+Gangadharan+Want+People+Say+That+Idea&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-23T15:53:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "2ff3fe30000645bc",
@@ -7407,7 +8005,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=2027+predictions+Enterprise+automation+gets+harder+models+get+smarter&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-23T15:53:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "a5de8eb79e845836",
@@ -7451,7 +8049,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+SAP+and+Microsoft+Innovate+Together+Deliver+Value+for&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-20T16:21:30+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "474b5cf2ce71299b",
@@ -7501,7 +8099,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=From+Melbourne+Mexico+How+SAP+Concur+and+Help+the&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-11-20T13:57:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "89959d7a60f0adc4",
@@ -7525,7 +8123,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Securing+AI-Fueled+DevSecOps+for+SAP&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
    "visto_il": "2026-11-20T13:57:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "a8fae250f3d43943",
@@ -7600,7 +8198,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Takeda+Turns+SAP+S%2F4HANA+Support+Digital+Transformation&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-20T13:57:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "5e86197c81092fb7",
@@ -7694,7 +8292,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Why+Enterprise+Architecture+Becoming+Key+Successful&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-20T13:57:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "e86d28d3801c5259",
@@ -7864,7 +8462,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Figaf+Weekly+agents+Edge+and+tool+won+use&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-20T13:57:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "1a76aaa48e054829",
@@ -7962,7 +8560,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+amplia+collaborazione+con+AstraZeneca+per+adozione+RISE+with&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-24T15:45:35+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "0fdc090d2c0905df",
@@ -8165,7 +8763,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Who+Wins+the+Next+Disruption+Five+Rules+for+Creating&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/supply-chain",
    "visto_il": "2026-11-19T14:20:41+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "587ca8f9f560f4fa",
@@ -8654,7 +9252,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Bestseller+Turned+Fragmented+Workforce+Data+into+Trusted+People&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-18T13:52:46+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "3e2af87eae438df3",
@@ -8701,7 +9299,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Recognized+Customers+Choice+the+2026+Gartner+Peer+Insights&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
    "visto_il": "2026-11-18T13:52:46+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "d324bccf738556b4",
@@ -10312,7 +10910,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Why+SAP+BTP+destinations+fail+and+how+can+you&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-17T17:03:59+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "387ecf1ecf3d12cf",
@@ -11729,7 +12327,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Dalle+risposte+alle+previsioni+prossimo+salto+dell+per+business&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-13T13:00:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "89efb69bcce73ecd",
@@ -11935,7 +12533,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Navigating+November+Historic+SAP+Security+Patch+Day&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-11-13T13:00:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "5e36bead55f07ac7",
@@ -11959,7 +12557,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Navigating+November+Historic+SAP+Security+Patch+Day&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-11-13T13:00:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "75b2089411d1f840",
@@ -12032,7 +12630,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+VFC+inaugurano+Fashion+Store+intelligente&sortBy=%22date_posted%22",
    "link_sap_help": "https://www.sap.com/products.html",
    "visto_il": "2026-11-13T13:00:40+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9316dfac139600fd",
@@ -12814,7 +13412,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Lakehouse+nuove+innovazioni+Data+Fabric+SAP+Business+Data&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-11-12T13:42:24+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9304ccfea17c89d2",
@@ -13109,7 +13707,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+flood+wave+here+How+changing+SAP+vulnerability+research&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-11-11T12:39:31+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "9569c689dda0424c",
@@ -13644,7 +14242,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+Road+SAP+BTP+auf+sicheren+Wegen+Security+Monitoring&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-11T12:39:31+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "8bd1642b62155a9f",
@@ -14064,7 +14662,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Security+Patch+Day+November+2026&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-11-10T13:25:15+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "49fd93ff40361a3a",
@@ -14459,7 +15057,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+you+monitor+SAP+Cloud+Integration+before+iFlows+fail&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-10T13:25:15+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "391d62f1e449bce9",
@@ -14481,7 +15079,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Release+2610+Automating+the+B2B+migration+journey&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-11T12:39:31+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "8795b945cd4c1c79",
@@ -14579,7 +15177,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=ERP+Today+Magazine+2026+Edition&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-11-09T17:47:22+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "5abef926dc69addb",
@@ -14678,7 +15276,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Proactive+support+approach+How+reduce+downtime+and+resolve+issues&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-11-09T17:47:22+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "952bfc6b685585d4",
@@ -14844,7 +15442,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Essential+Tools+for+Building+Agents+SAP+Build+connect+validate&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
    "visto_il": "2026-11-30T16:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "8d3508c2d3c7d9ca",
@@ -15011,7 +15609,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Experiment+Migrating+SAP+Integration+Suite+with+Agents+and+Figaf&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-09T13:49:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "62500c366bc43f63",
@@ -16263,7 +16861,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Figaf+Weekly+you+need+different+migration+tool+than+the&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-11-06T12:53:12+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "8a1802afa8b71677",
@@ -18493,7 +19091,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Consistent+performance+under+load+How+keep+critical+processes+running&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-11-07T11:40:35+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "accbbcdc136d21f3",
@@ -20380,7 +20978,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Enterprise+Gateway+Governing+Agents+Integration+Suite+TechEd+2026&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-10-30T11:20:34+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "098e61b8b23763e4",
@@ -20404,7 +21002,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+Hidden+Bottleneck+SAP+Delivery+Why+System+Refresh+Deserves&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
    "visto_il": "2026-10-30T14:30:25+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "fd182e44d231ea60",
@@ -20478,7 +21076,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Days+Zero+How+Ransomware+and+Accelerated+Exploitation+are+Reshaping&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-10-30T06:10:30+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "3f59f5f812dac29e",
@@ -20504,7 +21102,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Days+Zero+How+Ransomware+and+Accelerated+Exploitation+are+Reshaping&sortBy=%22date_posted%22",
    "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
    "visto_il": "2026-10-30T06:10:30+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "7aeb5161a4e1971c",
@@ -21153,7 +21751,7 @@
    "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Identity+Management+and+BTP+Unexpected+Requirement&sortBy=%22date_posted%22",
    "link_sap_help": "https://help.sap.com/docs/btp",
    "visto_il": "2026-10-30T06:10:30+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
+   "aggiornato_il": "2026-12-07T16:53:25+00:00"
   },
   {
    "id": "f62c969fc5fded64",
@@ -21366,639 +21964,6 @@
    "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
    "visto_il": "2026-10-27T10:27:58+00:00",
    "aggiornato_il": "2026-10-29T06:09:35+00:00"
-  },
-  {
-   "id": "2d1646dad50e9ab5",
-   "titolo": "SAP TechEd in 2026: SAP Tells Developers “You Can Build the Autonomous Enterprise”",
-   "url": "https://news.sap.com/2026/10/sap-teched-developers-you-can-build-autonomous-enterprise",
-   "fonte": "SAP News Center",
-   "fonte_id": "sap_news_center",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T16:30:00+00:00",
-   "sommario": "With comprehensive AI tools and the SAP Business AI Platform, developers, customers, and partners can build the Autonomous Enterprise.",
-   "autore": "Alexa MacDonald",
-   "categorie": [
-    "ai_data"
-   ],
-   "match": [
-    "business ai"
-   ],
-   "score": 36,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+TechEd+2026+SAP+Tells+Developers+You+Can+Build&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-11-11T15:36:35+00:00"
-  },
-  {
-   "id": "de1689715efec69b",
-   "titolo": "Event-driven integration with SAP Integration Suite, advanced event mesh",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/event-driven-integration-with-sap-integration-suite-advanced-event-mesh/ba-p/14512558",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T16:11:18+00:00",
-   "sommario": "If you are evaluating event-driven integration, whether that includes SAP business applications or not, then SAP Integration Suite, advanced event mesh deserves serious consideration. This article discusses the key capabilities and how SAP Integration Suite, advanced event mesh compares to some alternatives, how it fits into a broader integration architecture, as well as its significance for Agentic AI.",
-   "autore": "robert_pickering",
-   "categorie": [
-    "btp_integration"
-   ],
-   "match": [
-    "integration suite",
-    "advanced event mesh",
-    "event mesh"
-   ],
-   "score": 68,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Event-driven+integration+with+SAP+Integration+Suite+advanced+event+mesh&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/btp",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-11-02T06:10:03+00:00"
-  },
-  {
-   "id": "6489f5b369a8fd09",
-   "titolo": "Works Council Engagement: The Make-or-Break Step in M&A HR (HCM) System Migrations",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/works-council-engagement-the-make-or-break-step-in-m-amp-a-hr-hcm-system/ba-p/14511335",
-   "fonte": "SAP Community - blog dei membri",
-   "fonte_id": "sap_community_members",
-   "tipo_fonte": "community",
-   "pubblicato": "2026-10-28T15:45:58+00:00",
-   "sommario": "HR TECHNOLOGY M&A INTEGRATION Works Council Engagement: The Make-or-Break Step in M&A HR System Migrations Co-determination, consultation, and approval rights over HR systems and employee data Who this is for: program leads, HRIS teams, Legal, and Privacy teams moving an acquired workforce onto a new HR platform (for example from Workday into SAP SuccessFactors) where acquired employees sit in countries with works…",
-   "autore": "manubhutani",
-   "categorie": [
-    "hr_procurement"
-   ],
-   "match": [
-    "successfactors"
-   ],
-   "score": 32,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Works+Council+Engagement+The+Make-or-Break+Step+M%26A+HCM+System&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-11-01T14:30:00+00:00"
-  },
-  {
-   "id": "74e90421b70938c7",
-   "titolo": "How to Delete a Stuck Service Entry Sheet in SAP S/4HANA Public Cloud When Originated from SAP BN",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-delete-a-stuck-service-entry-sheet-in-sap-s-4hana-public-cloud-when/ba-p/14512495",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T15:42:04+00:00",
-   "sommario": "Your supplier created a Service Entry Sheet in SAP Business Network. It landed in S/4HANA. Now nobody can delete it— the PO quantity is blocked, there is no cancel button in Business Network, and S/4HANA refuses to let you remove it manually. This blog explains why it happens and gives you two ways to fix it.",
-   "autore": "Vignesh_Rajoli",
-   "categorie": [
-    "s4hana",
-    "hr_procurement"
-   ],
-   "match": [
-    "s/4hana",
-    "business network",
-    "supplier"
-   ],
-   "score": 70,
-   "livello": "must",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Delete+Stuck+Service+Entry+Sheet+SAP+S%2F4HANA+Public&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-11-02T06:10:03+00:00"
-  },
-  {
-   "id": "b5813d1d1ec3be94",
-   "titolo": "Must-Knows: Moving a Non-SAP Workforce to SuccessFactors in an M&A Engagement",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-members/must-knows-moving-a-non-sap-workforce-to-successfactors-in-an-m-amp-a/ba-p/14511332",
-   "fonte": "SAP Community - blog dei membri",
-   "fonte_id": "sap_community_members",
-   "tipo_fonte": "community",
-   "pubblicato": "2026-10-28T15:39:10+00:00",
-   "sommario": "Must-Knows: Moving a Non-SAP Workforce to SuccessFactors in an M&A Engagement Lift and shift or harmonize? A high-level guide to the critical focus areas Applies when the parent runs on SAP SuccessFactors and acquired company runs on a different HR platform like Workday. Summary When an acquired company runs on a non-SAP HCM platform and the parent runs on SAP SuccessFactors, the integration is rarely a single…",
-   "autore": "manubhutani",
-   "categorie": [
-    "hr_procurement"
-   ],
-   "match": [
-    "sap hcm",
-    "successfactors"
-   ],
-   "score": 40,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Must-Knows+Moving+Non-SAP+Workforce+SuccessFactors+M%26A+Engagement&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-31T13:52:03+00:00"
-  },
-  {
-   "id": "942f7aa2a8a5d163",
-   "titolo": "SAP and NTT Plan to Cooperate on Sovereign Cloud and Business AI",
-   "url": "https://sapinsider.org/blogs/sap-and-ntt-plan-to-cooperate-on-sovereign-cloud-and-business-ai",
-   "fonte": "SAPinsider",
-   "fonte_id": "sapinsider",
-   "tipo_fonte": "press",
-   "pubblicato": "2026-10-28T15:33:27+00:00",
-   "sommario": "SAP and NTT announced on October 28 their intention to cooperate on SAP Sovereign Cloud and SAP Business AI. The first planned area combines SAP Sovereign Cloud On-Site with NTT-managed infrastructure and operations, and the companies intend to explore AI opportunities next. The post SAP and NTT Plan to Cooperate on Sovereign Cloud and Business AI appeared first on SAPinsider .",
-   "autore": "SAPinsider Staff",
-   "categorie": [
-    "ai_data"
-   ],
-   "match": [
-    "business ai"
-   ],
-   "score": 30,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+and+NTT+Plan+Cooperate+Sovereign+Cloud+and+Business&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-30T11:20:34+00:00"
-  },
-  {
-   "id": "9710f5e665849c9d",
-   "titolo": "Streamlining Supplier Payments",
-   "url": "https://sapinsider.org/case-studies/streamlining-supplier-payments",
-   "fonte": "SAPinsider",
-   "fonte_id": "sapinsider",
-   "tipo_fonte": "press",
-   "pubblicato": "2026-10-28T15:33:06+00:00",
-   "sommario": "How a textile manufacturer achieved over 80% faster processing on international payments. A North Carolina textile manufacturer sources fabrics from Asia, Europe, and South America. The company processes monthly payments to over 200 suppliers in 15+ currencies, totaling more than $5 million each month. The post Streamlining Supplier Payments appeared first on SAPinsider .",
-   "autore": "Lisa Dodson",
-   "categorie": [
-    "hr_procurement"
-   ],
-   "match": [
-    "supplier"
-   ],
-   "score": 22,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Streamlining+Supplier+Payments&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_SUCCESSFACTORS_PLATFORM",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-30T06:10:30+00:00"
-  },
-  {
-   "id": "31f4a2f73bc199a6",
-   "titolo": "Optimizing Financial Operations",
-   "url": "https://sapinsider.org/case-studies/optimizing-financial-operations",
-   "fonte": "SAPinsider",
-   "fonte_id": "sapinsider",
-   "tipo_fonte": "press",
-   "pubblicato": "2026-10-28T15:25:02+00:00",
-   "sommario": "How Monex helped a global non-profit streamline payments across 25+ countries. A global non-profit manages thousands of annual payments to local partners, field staff, and vendors across multiple currencies. The organization also receives donations in various currencies, primarily from North America and Europe. The post Optimizing Financial Operations appeared first on SAPinsider .",
-   "autore": "Lisa Dodson",
-   "categorie": [
-    "finance"
-   ],
-   "match": [
-    "financial"
-   ],
-   "score": 24,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Optimizing+Financial+Operations&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/finance",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-29T14:38:29+00:00"
-  },
-  {
-   "id": "a19861ac8711354f",
-   "titolo": "Thinking to get SAP training in Pakistan but confused.",
-   "url": "https://www.reddit.com/r/SAP/comments/1xhqmz9/thinking_to_get_sap_training_in_pakistan_but",
-   "fonte": "Reddit r/SAP",
-   "fonte_id": "reddit_sap",
-   "tipo_fonte": "community",
-   "pubblicato": "2026-10-28T15:07:48+00:00",
-   "sommario": "Hello Everyone, I am a Graduate of Software Engineering working as a DevOps Engineer in Pakistan and looking to join sap and training but not sure which path is good for me as i am not much interested in the coding. but as a Devops engineer i am working on the aws cloud for the applications deployment etc. submitted by /u/Frequent_Doubt6109 [link] [comments]",
-   "autore": "/u/Frequent_Doubt6109",
-   "categorie": [
-    "tech_ops"
-   ],
-   "match": [
-    "aws",
-    "devops"
-   ],
-   "score": 26,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Thinking+get+SAP+training+Pakistan+but+confused.&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-30T14:30:25+00:00"
-  },
-  {
-   "id": "722df1088151ea5c",
-   "titolo": "Q3 2026: Quarterly Release Highlights for SAP BAIP Security and Identity & Access Management",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/q3-2026-quarterly-release-highlights-for-sap-baip-security-and-identity-amp/ba-p/14512470",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T15:00:02+00:00",
-   "sommario": "Security is constantly evolving—and so are the ways we protect our SAP landscapes. What’s new in SAP BAIP Security and Identity & Access Management? From new capabilities to valuable enhancements, here’s your quarterly roundup of the latest updates you won’t want to miss.",
-   "autore": "RegineSchimmer",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [],
-   "score": 22,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=2026+Quarterly+Release+Highlights+for+SAP+BAIP+Security+and&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-11-01T14:30:00+00:00"
-  },
-  {
-   "id": "2b89e508079f3190",
-   "titolo": "SAP at the Agentic AI Foundation: Shaping the Rules of Standardized AI",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-at-the-agentic-ai-foundation-shaping-the-rules-of-standardized-ai/ba-p/14512407",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T14:40:22+00:00",
-   "sommario": "The standards we help define today will determine whether tomorrow's agentic systems actually work in complex, regulated enterprise environments. SAP joined the Agentic AI Foundation (AAIF) just days after its launch in December 2025 as a gold member. In this blog post, I talk about our motivation to engage with community built around agentic standardization through the Agentic AI Foundation and share some of SAP's…",
-   "autore": "Fempel",
-   "categorie": [
-    "ai_data"
-   ],
-   "match": [
-    "ai foundation"
-   ],
-   "score": 34,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+the+Agentic+Foundation+Shaping+the+Rules+Standardized&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
-   "visto_il": "2026-10-28T14:29:19+00:00",
-   "aggiornato_il": "2026-11-01T14:30:00+00:00"
-  },
-  {
-   "id": "4129d839ee320bce",
-   "titolo": "SAP Brings Migration and Modernization Assistants to Customers’ Cloud ERP Transformations",
-   "url": "https://news.sap.com/2026/10/migration-and-modernization-assistants-sap-customer-cloud-erp-transformations",
-   "fonte": "SAP News Center",
-   "fonte_id": "sap_news_center",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T11:00:00+00:00",
-   "sommario": "Organizations can simplify transformation activities, accelerate project execution, improve decision-making, and increase readiness.",
-   "autore": "Maura Hameroff",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [],
-   "score": 24,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Brings+Migration+and+Modernization+Assistants+Customers+Cloud+ERP&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-11-11T15:36:35+00:00"
-  },
-  {
-   "id": "eb946349ab3d9978",
-   "titolo": "SAP Joule Assistants Plug & Play: Available Today",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-assistants-plug-amp-play-available-today/ba-p/14511969",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T10:51:35+00:00",
-   "sommario": "Disclaimer : Joule Studio is currently only available for eligible customers enrolled within a corresponding Early Adopter Care (EAC) program. Kindly contact your SAP Account Executive, CSP or CSM for enrolling to EAC. Access Provisioning Guidelines To provision your access, please follow the Get Started with Joule Studio link. Once there, navigate to the Project Board and complete the required activities.…",
-   "autore": "Yogananda",
-   "categorie": [
-    "ai_data"
-   ],
-   "match": [
-    "joule"
-   ],
-   "score": 52,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Joule+Assistants+Plug+Play+Available+Today&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
-   "visto_il": "2026-10-28T06:06:34+00:00",
-   "aggiornato_il": "2026-10-29T14:38:29+00:00"
-  },
-  {
-   "id": "fa78c985ff4ee2e1",
-   "titolo": "Days to Zero: How Ransomware and Accelerated Exploitation are Reshaping SAP Security",
-   "url": "https://onapsis.com/threat-research/days-to-zero-sap-onapsis-recorded-future",
-   "fonte": "Onapsis Blog",
-   "fonte_id": "onapsis_blog",
-   "tipo_fonte": "vendor",
-   "pubblicato": "2026-10-28T10:37:17+00:00",
-   "sommario": "Explore how threat actors are accelerating exploitation of SAP with insights from Onapsis & Recorded Future. The post Days to Zero: How Ransomware and Accelerated Exploitation are Reshaping SAP Security appeared first on Onapsis .",
-   "autore": "Luciana Tabo",
-   "categorie": [
-    "security"
-   ],
-   "match": [
-    "ransomware",
-    "threat"
-   ],
-   "score": 34,
-   "livello": "info",
-   "vendor": "onapsis",
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Days+Zero+How+Ransomware+and+Accelerated+Exploitation+are+Reshaping&sortBy=%22date_posted%22",
-   "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
-   "visto_il": "2026-10-30T06:10:30+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "521683ce535bb42b",
-   "titolo": "AI-Assisted Role Wizard: Let your work speak for itself",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/ai-assisted-role-wizard-let-your-work-speak-for-itself/ba-p/14511806",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T09:27:41+00:00",
-   "sommario": "Since introducing the Role-based Process Overview capability, people across organizations have been able to immediately see which processes are relevant to their work. Now, we're taking it one step further because finding the right role shouldn't require knowing your dictionary inside and out. We're excited to announce an AI-driven enhancement to the Role-based Process Overview capability: an access aware…",
-   "autore": "chelsea_lueth",
-   "categorie": [
-    "altro"
-   ],
-   "match": [],
-   "score": 16,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=AI-Assisted+Role+Wizard+Let+your+work+speak+for+itself&sortBy=%22date_posted%22",
-   "link_sap_help": "https://www.sap.com/products.html",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-10-31T13:52:03+00:00"
-  },
-  {
-   "id": "f9e36d4e7856de13",
-   "titolo": "BTPEA Is Now Available in China: Bringing Consumption-Based Flexibility to SAP BAIP Customers",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/btpea-is-now-available-in-china-bringing-consumption-based-flexibility-to/ba-p/14511437",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T08:09:28+00:00",
-   "sommario": "SAP BTP Enterprise Agreement (BTPEA) was officially released in China on May 21, 2026 (SKU 8016044), bringing a consumption-based commercial model to SAP BAIP customers in the China market. Why Is BTPEA in China an Important Milestone? The launch of BTPEA in China marks an important step in expanding the commercial options available to SAP BAIP customers, creating opportunities to onboard more services into the…",
-   "autore": "TiaXu",
-   "categorie": [
-    "btp_integration"
-   ],
-   "match": [
-    "btp"
-   ],
-   "score": 58,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=BTPEA+Now+Available+China+Bringing+Consumption-Based+Flexibility+SAP+BAIP&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/btp",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-11-01T06:06:28+00:00"
-  },
-  {
-   "id": "9e7e8e774ae1915b",
-   "titolo": "The depreciation results differ between the two currencies - SAP S/4HANA Cloud Public Edition",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-depreciation-results-differ-between-the-two-currencies-sap-s-4hana/ba-p/14512190",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T08:01:40+00:00",
-   "sommario": "After running depreciation, upon comparing the Company Code currency and Global Currency, the exchange rate did not use the one defined by the customer. The depreciation run does NOT translate the posting amounts for the individual currencies. In fact the currency translation takes place for the asset acquisition posting with the given posting parameters (posting date, etc.). For example, an asset has the initial…",
-   "autore": "evelynliu",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [
-    "s/4hana"
-   ],
-   "score": 60,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=The+depreciation+results+differ+between+the+two+currencies+SAP&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-10-31T13:52:03+00:00"
-  },
-  {
-   "id": "8f4c290c7695eb24",
-   "titolo": "SAP and NTT to Cooperate on Delivering Trusted Sovereign Cloud and SAP Business AI Capabilities",
-   "url": "https://news.sap.com/2026/10/sap-ntt-to-cooperate-deliver-trusted-sovereign-cloud-sap-business-ai-capabilities",
-   "fonte": "SAP News Center",
-   "fonte_id": "sap_news_center",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T08:00:00+00:00",
-   "sommario": "TOKYO — The companies share the ambition to advance secure, resilient and sovereign digital transformation for regulated industries.",
-   "autore": "SAP News",
-   "categorie": [
-    "ai_data"
-   ],
-   "match": [
-    "business ai"
-   ],
-   "score": 36,
-   "livello": "info",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+and+NTT+Cooperate+Delivering+Trusted+Sovereign+Cloud+and&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/sap-business-technology-platform/sap-ai-core",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-11-11T15:36:35+00:00"
-  },
-  {
-   "id": "38c25f01d2df1fed",
-   "titolo": "How to modify the Legacy Data Transfer date - SAP S/4HANA Cloud Public Edition",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/how-to-modify-the-legacy-data-transfer-date-sap-s-4hana-cloud-public/ba-p/14512153",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T07:00:35+00:00",
-   "sommario": "How to modify the Legacy Data Transfer date in the Make Company Code Settings app- SAP S/4HANA Cloud Public Edition",
-   "autore": "evelynliu",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [
-    "s/4hana"
-   ],
-   "score": 60,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+modify+the+Legacy+Data+Transfer+date+SAP+S%2F4HANA&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-28T11:17:08+00:00",
-   "aggiornato_il": "2026-10-30T14:30:25+00:00"
-  },
-  {
-   "id": "ba9966cd827648f6",
-   "titolo": "SAP RISE: Network Connectivity and BGP Routing",
-   "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/sap-rise-network-connectivity-and-bgp-routing/ba-p/14511890",
-   "fonte": "SAP Community - Technology blogs",
-   "fonte_id": "sap_community_tech",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T06:07:09+00:00",
-   "sommario": "SAP Private Cloud Connectivity: BGP and Routing Across Subsidiaries Connecting a customer’s extensive corporate network, including multiple subsidiaries, to RISE with SAP requires careful coordination of connectivity and routing policies. Drawing on my experience in SAP Basis and Technical Service Management, this article explores cloud connectivity options, how BGP advertisements influence traffic across primary…",
-   "autore": "Miguelzuletar",
-   "categorie": [
-    "tech_ops",
-    "s4hana"
-   ],
-   "match": [
-    "private cloud",
-    "rise with sap",
-    "basis"
-   ],
-   "score": 84,
-   "livello": "must",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+RISE+Network+Connectivity+and+BGP+Routing&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
-   "visto_il": "2026-10-29T06:09:35+00:00",
-   "aggiornato_il": "2026-10-30T06:10:30+00:00"
-  },
-  {
-   "id": "55dce1282af18131",
-   "titolo": "SAP Managed Integration for SAP S/4HANA Cloud Private Edition -- adoption experience",
-   "url": "https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/sap-managed-integration-for-sap-s-4hana-cloud-private-edition-adoption/ba-p/14500934",
-   "fonte": "SAP Community - ERP blogs",
-   "fonte_id": "sap_community_erp",
-   "tipo_fonte": "official",
-   "pubblicato": "2026-10-28T03:05:54+00:00",
-   "sommario": "SAP Managed Integration for SAP S/4HANA Cloud Private Edition From an integration project to an adoption experience Already running SAP S/4HANA Cloud Private Edition and ready to adopt another SAP solution? SAP-Managed Integration simplifies the connection by letting SAP handle the supported technical integration—helping you get started with less effort. This post kicks off a multipart blog series. We'll introduce…",
-   "autore": "DJ_SAP",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [
-    "s/4hana"
-   ],
-   "score": 60,
-   "livello": "watch",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Managed+Integration+for+SAP+S%2F4HANA+Cloud+Private+Edition&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-28T06:06:34+00:00",
-   "aggiornato_il": "2026-11-03T15:28:04+00:00"
-  },
-  {
-   "id": "2734a6e13d5ec15c",
-   "titolo": "[Architecture Blueprint] S/4HANA 3-Tier Extensibility & Clean Core Decision Model",
-   "url": "https://www.reddit.com/r/SAP/comments/1xhbv75/architecture_blueprint_s4hana_3tier_extensibility",
-   "fonte": "Reddit r/SAP",
-   "fonte_id": "reddit_sap",
-   "tipo_fonte": "community",
-   "pubblicato": "2026-10-28T02:08:51+00:00",
-   "sommario": "submitted by /u/Sea-Recognition-2595 [link] [comments]",
-   "autore": "/u/Sea-Recognition-2595",
-   "categorie": [
-    "s4hana"
-   ],
-   "match": [
-    "clean core",
-    "s/4hana"
-   ],
-   "score": 76,
-   "livello": "must",
-   "vendor": null,
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=Architecture+Blueprint+S%2F4HANA+3-Tier+Extensibility+Clean+Core+Decision+Model&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE",
-   "visto_il": "2026-10-28T06:06:34+00:00",
-   "aggiornato_il": "2026-10-28T11:17:08+00:00"
-  },
-  {
-   "id": "c2d23918f27397dd",
-   "titolo": "How Redwood Software’s integration capabilities connect your workflows across SAP and AWS",
-   "url": "https://www.redwood.com/article/integration-capabilities-cloud-orchestration",
-   "fonte": "Redwood Software Blog",
-   "fonte_id": "redwood_blog",
-   "tipo_fonte": "vendor",
-   "pubblicato": "2026-10-26T23:37:03+00:00",
-   "sommario": "See how RunMyJobs connects SAP, AWS and on-premises systems to reduce manual handoffs and coordinate critical workflows.",
-   "autore": "Redwood Software",
-   "categorie": [
-    "tech_ops"
-   ],
-   "match": [
-    "aws"
-   ],
-   "score": 16,
-   "livello": "info",
-   "vendor": "redwood",
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=How+Redwood+Software+integration+capabilities+connect+your+workflows+across&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/SAP_HANA_PLATFORM",
-   "visto_il": "2026-12-05T16:35:05+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "bc6e9a2053b0dd13",
-   "titolo": "SAP Managed File Transfer by Redwood: Bringing Native MFT to SAP Integration Suite",
-   "url": "https://www.redwood.com/article/sap-managed-file-transfer-by-redwood-solex",
-   "fonte": "Redwood Software Blog",
-   "fonte_id": "redwood_blog",
-   "tipo_fonte": "vendor",
-   "pubblicato": "2026-10-26T19:07:50+00:00",
-   "sommario": "Discover how SAP Managed File Transfer by Redwood, now available as an SAP Solution Extension, gives SAP customers a secure, upgrade-safe way to run enterprise file transfer in SAP Integration Suite as they move to RISE with SAP.",
-   "autore": "Kristin Gelinas",
-   "categorie": [
-    "btp_integration",
-    "s4hana"
-   ],
-   "match": [
-    "integration suite",
-    "rise with sap",
-    "upgrade"
-   ],
-   "score": 78,
-   "livello": "must",
-   "vendor": "redwood",
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=SAP+Managed+File+Transfer+Redwood+Bringing+Native+MFT+SAP&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/btp",
-   "visto_il": "2026-12-06T16:35:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "699085308bfef408",
-   "titolo": "PHP Vulnerabilities CVE-2026-109618 & CVE-2026-109619: What SAP Customers Need to Know",
-   "url": "https://securitybridge.com/blog/php-vulnerabilities-cve-2026-109618-cve-2026-109619",
-   "fonte": "SecurityBridge Blog",
-   "fonte_id": "securitybridge_blog",
-   "tipo_fonte": "vendor",
-   "pubblicato": "2026-10-26T12:01:41+00:00",
-   "sommario": "Learn how PHP vulnerabilities CVE-2026-109618 and CVE-2026-109619 affect SAP environments, which systems are at risk, and what SAP customers should do. The post PHP Vulnerabilities CVE-2026-109618 & CVE-2026-109619: What SAP Customers Need to Know appeared first on SecurityBridge .",
-   "autore": "Joris van de Vis",
-   "categorie": [
-    "security"
-   ],
-   "match": [
-    "cve"
-   ],
-   "score": 32,
-   "livello": "info",
-   "vendor": "securitybridge",
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=PHP+Vulnerabilities+CVE-2026-109618+CVE-2026-109619+What+SAP+Customers+Need+Know&sortBy=%22date_posted%22",
-   "link_sap_help": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
-   "visto_il": "2026-12-06T16:35:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
-  },
-  {
-   "id": "2d73338c92d07057",
-   "titolo": "A smooth move from SAP PI TPM to Integration Suite with Figaf and FAID",
-   "url": "https://figaf.com/b2b-migration-from-sap-pi-tpm-to-integration-suite-with-faid",
-   "fonte": "Figaf Blog",
-   "fonte_id": "figaf_blog",
-   "tipo_fonte": "vendor",
-   "pubblicato": "2026-10-23T00:00:00+00:00",
-   "sommario": "Read every B2B agreement from SAP PI, let FAID agents make them ready, and plan the migration in waves. Two new videos show how on live systems.",
-   "autore": "",
-   "categorie": [
-    "btp_integration"
-   ],
-   "match": [
-    "integration suite"
-   ],
-   "score": 56,
-   "livello": "watch",
-   "vendor": "figaf",
-   "link_linkedin": "https://www.linkedin.com/search/results/content/?keywords=smooth+move+from+SAP+TPM+Integration+Suite+with+Figaf&sortBy=%22date_posted%22",
-   "link_sap_help": "https://help.sap.com/docs/btp",
-   "visto_il": "2026-12-06T16:35:18+00:00",
-   "aggiornato_il": "2026-12-06T16:35:18+00:00"
   }
  ],
  "fonti": {
@@ -22013,8 +21978,8 @@
    "scartati": 0,
    "url_usato": "https://news.sap.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "sap_news_italia": {
    "id": "sap_news_italia",
@@ -22027,8 +21992,8 @@
    "scartati": 0,
    "url_usato": "https://news.sap.com/italy/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "sap_community_tech": {
    "id": "sap_community_tech",
@@ -22041,8 +22006,8 @@
    "scartati": 0,
    "url_usato": "https://community.sap.com/khhcw49343/rss/board?board.id=technology-blog-sap",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "sap_community_erp": {
    "id": "sap_community_erp",
@@ -22055,8 +22020,8 @@
    "scartati": 0,
    "url_usato": "https://community.sap.com/khhcw49343/rss/board?board.id=erp-blog-sap",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "sap_community_members": {
    "id": "sap_community_members",
@@ -22069,8 +22034,8 @@
    "scartati": 0,
    "url_usato": "https://community.sap.com/khhcw49343/rss/board?board.id=technology-blog-members",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "erp_today": {
    "id": "erp_today",
@@ -22079,12 +22044,12 @@
    "url": "https://erp.today/feed/",
    "ok": true,
    "stato": "HTTP 200",
-   "elementi": 2,
-   "scartati": 8,
+   "elementi": 3,
+   "scartati": 7,
    "url_usato": "https://erp.today/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "sapinsider": {
    "id": "sapinsider",
@@ -22097,8 +22062,8 @@
    "scartati": 0,
    "url_usato": "https://sapinsider.org/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "e3mag": {
    "id": "e3mag",
@@ -22111,8 +22076,8 @@
    "scartati": 0,
    "url_usato": "https://e3mag.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:20+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:20+00:00"
   },
   "diginomica": {
    "id": "diginomica",
@@ -22121,12 +22086,12 @@
    "url": "https://diginomica.com/feed",
    "ok": true,
    "stato": "HTTP 200",
-   "elementi": 0,
-   "scartati": 10,
+   "elementi": 1,
+   "scartati": 9,
    "url_usato": "https://diginomica.com/feed",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:13+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:13+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "theregister_erp": {
    "id": "theregister_erp",
@@ -22139,8 +22104,8 @@
    "scartati": 49,
    "url_usato": "https://www.theregister.com/headlines.atom",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "reddit_sap": {
    "id": "reddit_sap",
@@ -22154,7 +22119,7 @@
    "url_usato": "https://www.reddit.com/r/SAP/.rss",
    "suggerimento": "",
    "ultimo_ok": "2026-11-17T17:03:55+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "onapsis_blog": {
    "id": "onapsis_blog",
@@ -22167,8 +22132,8 @@
    "scartati": 0,
    "url_usato": "https://onapsis.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "securitybridge_blog": {
    "id": "securitybridge_blog",
@@ -22181,8 +22146,8 @@
    "scartati": 0,
    "url_usato": "https://securitybridge.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "pathlock_blog": {
    "id": "pathlock_blog",
@@ -22195,8 +22160,8 @@
    "scartati": 0,
    "url_usato": "https://pathlock.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "figaf_blog": {
    "id": "figaf_blog",
@@ -22209,8 +22174,8 @@
    "scartati": 0,
    "url_usato": "https://figaf.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "int4_blog": {
    "id": "int4_blog",
@@ -22223,8 +22188,8 @@
    "scartati": 0,
    "url_usato": "https://int4.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:21+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:21+00:00"
   },
   "avantra_blog": {
    "id": "avantra_blog",
@@ -22237,8 +22202,8 @@
    "scartati": 0,
    "url_usato": "https://www.avantra.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:22+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:22+00:00"
   },
   "redwood_blog": {
    "id": "redwood_blog",
@@ -22251,8 +22216,8 @@
    "scartati": 4,
    "url_usato": "https://www.redwood.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:22+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:22+00:00"
   },
   "serrala_blog": {
    "id": "serrala_blog",
@@ -22265,8 +22230,8 @@
    "scartati": 5,
    "url_usato": "https://www.serrala.com/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:22+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:22+00:00"
   },
   "fivetran_blog": {
    "id": "fivetran_blog",
@@ -22279,8 +22244,8 @@
    "scartati": 70,
    "url_usato": "https://www.fivetran.com/blog/rss.xml",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:14+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:14+00:00"
+   "ultimo_ok": "2026-12-07T16:53:22+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:22+00:00"
   },
   "whatfix_blog": {
    "id": "whatfix_blog",
@@ -22293,644 +22258,644 @@
    "scartati": 2,
    "url_usato": "https://whatfix.com/blog/feed/",
    "suggerimento": "",
-   "ultimo_ok": "2026-12-06T16:35:15+00:00",
-   "ultimo_tentativo": "2026-12-06T16:35:15+00:00"
+   "ultimo_ok": "2026-12-07T16:53:22+00:00",
+   "ultimo_tentativo": "2026-12-07T16:53:22+00:00"
   }
  },
  "link_health": {
-  "controllato_il": "2026-11-30T20:30:23+00:00",
+  "controllato_il": "2026-12-07T16:53:32+00:00",
   "link": {
    "https://basistechnologies.com": {
     "stato": 0,
     "esito": "bloccato",
     "ok": true,
     "errore": "ConnectionError",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://basistechnologies.com/request-a-demo/": {
     "stato": 0,
     "esito": "bloccato",
     "ok": true,
     "errore": "ConnectionError",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://basistechnologies.com/resources/": {
     "stato": 0,
     "esito": "bloccato",
     "ok": true,
     "errore": "ConnectionError",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://developer.phenom.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://developer.phenom.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://developers.docusign.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://developers.docusign.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://developers.project44.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://developers.project44.com/",
-    "controllato_il": "2026-11-30T20:30:16+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://docs.celonis.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://docs.celonis.com/",
-    "controllato_il": "2026-11-30T20:30:16+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://docs.neptune-software.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://docs.neptune-software.com/neptune-dxp/index.html",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://docs.uipath.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://docs.uipath.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://documentation.tricentis.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://documentation.tricentis.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://figaf.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://figaf.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:26+00:00"
    },
    "https://fivetran.com/docs": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://fivetran.com/docs/getting-started",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://help.theobald-software.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://help.theobald-software.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://int4.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://int4.com/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://int4.com/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://int4.com/contact/",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://onapsis.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://onapsis.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://onapsis.com/contact-us/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://onapsis.com/company/contact-us/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://onapsis.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://onapsis.com/resources/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://pathlock.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://pathlock.com/",
-    "controllato_il": "2026-11-30T20:30:17+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://pathlock.com/request-a-demo/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://pathlock.com/contact/?tab=request-a-demo",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://pathlock.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://pathlock.com/resources/",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://securitybridge.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://securitybridge.com/",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://smartshift.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://smartshift.com/",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://smartshift.com/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://smartshift.com/contact",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://smartshift.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://smartshift.com/resources",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://support.whatfix.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://support.whatfix.com/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://theobald-software.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://theobald-software.com/",
-    "controllato_il": "2026-11-30T20:30:18+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://theobald-software.com/en/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://theobald-software.com/en/contact",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://whatfix.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://whatfix.com/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://whatfix.com/request-demo/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://whatfix.com/request-demo/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://www.avantra.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.avantra.com/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:27+00:00"
    },
    "https://www.blackline.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.blackline.com/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.blackline.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.blackline.com/resources/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.celonis.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.celonis.com/",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.celonis.com/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.celonis.com/company/contact-us",
-    "controllato_il": "2026-11-30T20:30:19+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.docusign.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.docusign.com/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.docusign.com/demo": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.docusign.com/products/electronic-signature",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.esker.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.esker.com/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.esker.com/contact-us/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.esker.com/contact-us/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.esker.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.esker.com/resources/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.fivetran.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.fivetran.com/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.fivetran.com/demo": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://go.fivetran.com/demo",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.kyriba.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.kyriba.com/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.kyriba.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.kyriba.com/resources/",
-    "controllato_il": "2026-11-30T20:30:20+00:00"
+    "controllato_il": "2026-12-07T16:53:28+00:00"
    },
    "https://www.linkedin.com/company/avantra": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/avantra",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/basis-technologies": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/basis-technologies",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/blackline": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/blackline",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/celonis": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/celonis",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/docusign": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/docusign",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/esker": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/esker",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/fivetran": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/fivetran",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/int4": {
-    "stato": 200,
-    "esito": "ok",
-    "ok": true,
-    "finale": "https://www.linkedin.com/company/int4",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
-   },
-   "https://www.linkedin.com/company/kyriba": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
+    "finale": "https://www.linkedin.com/company/int4",
+    "controllato_il": "2026-12-07T16:53:29+00:00"
+   },
+   "https://www.linkedin.com/company/kyriba": {
+    "stato": 200,
+    "esito": "ok",
+    "ok": true,
     "finale": "https://www.linkedin.com/company/kyriba",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/neptune-software": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/neptune-software",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/onapsis": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/onapsis",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:29+00:00"
    },
    "https://www.linkedin.com/company/pathlock": {
-    "stato": 999,
-    "esito": "bloccato",
+    "stato": 200,
+    "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/pathlock",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/phenom-people": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/phenom-people",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/precisely": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/precisely",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/project44": {
-    "stato": 404,
+    "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/project44",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/redwood-software": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/redwood-software",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/securitybridge": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/securitybridge",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/serrala": {
-    "stato": 999,
-    "esito": "bloccato",
+    "stato": 200,
+    "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/serrala",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/smartshift-technologies": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/smartshift-technologies",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/snp-schneider-neureither-partner-se": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/snp-schneider-neureither-partner-se",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/theobald-software-gmbh": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/theobald-software-gmbh",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/tricentis": {
-    "stato": 999,
-    "esito": "bloccato",
-    "ok": true,
-    "finale": "https://www.linkedin.com/company/tricentis",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
-   },
-   "https://www.linkedin.com/company/uipath": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
+    "finale": "https://www.linkedin.com/company/tricentis",
+    "controllato_il": "2026-12-07T16:53:31+00:00"
+   },
+   "https://www.linkedin.com/company/uipath": {
+    "stato": 999,
+    "esito": "bloccato",
+    "ok": true,
     "finale": "https://www.linkedin.com/company/uipath",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/vertex-inc": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/vertex-inc",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.linkedin.com/company/vistex": {
-    "stato": 999,
-    "esito": "bloccato",
+    "stato": 200,
+    "esito": "ok",
     "ok": true,
     "finale": "https://www.linkedin.com/company/vistex",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.linkedin.com/company/whatfix": {
     "stato": 999,
     "esito": "bloccato",
     "ok": true,
     "finale": "https://www.linkedin.com/company/whatfix",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.neptune-software.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.neptune-software.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.phenom.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.phenom.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.phenom.com/request-demo": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.phenom.com/request-demo",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.precisely.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.precisely.com/",
-    "controllato_il": "2026-11-30T20:30:21+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.project44.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.project44.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.redwood.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.redwood.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.redwood.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.redwood.com/resources/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:30+00:00"
    },
    "https://www.serrala.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.serrala.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.serrala.com/en/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.serrala.com/wp-content/uploads/2024/10/Contact.png",
-    "controllato_il": "2026-11-30T20:30:23+00:00"
+    "controllato_il": "2026-12-07T16:53:32+00:00"
    },
    "https://www.snpgroup.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.snpgroup.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.snpgroup.com/en/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.snpgroup.com/en/contact/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.snpgroup.com/en/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.snpgroup.com/en/resources/",
-    "controllato_il": "2026-11-30T20:30:23+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.tricentis.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.tricentis.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.uipath.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.uipath.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vertexinc.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vertexinc.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vertexinc.com/contact-us": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vertexinc.com/contact-us",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vertexinc.com/resources": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vertexinc.com/resources",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vistex.com": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vistex.com/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vistex.com/contact/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vistex.com/contact/general-inquiry/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    },
    "https://www.vistex.com/resources/": {
     "stato": 200,
     "esito": "ok",
     "ok": true,
     "finale": "https://www.vistex.com/resources/",
-    "controllato_il": "2026-11-30T20:30:22+00:00"
+    "controllato_il": "2026-12-07T16:53:31+00:00"
    }
   }
  },
- "aggiornato_il": "2026-12-06T16:35:18+00:00"
+ "aggiornato_il": "2026-12-07T16:53:25+00:00"
 }
