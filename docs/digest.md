@@ -1,16 +1,16 @@
 # Radar SAP - 08/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 36 notizie (38 da leggere) da 20/21 fonti attive.
+Ultime 24h: 38 notizie (39 da leggere) da 19/21 fonti attive.
 
 ## S/4HANA & Clean Core
 
 - **[Da leggere]** [How to Use Check and Modify BAdI for Service Transactions](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/how-to-use-check-and-modify-badi-for-service-transactions/ba-p/14536999) - _SAP Community - ERP blogs_ (rilevanza 94) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=How+Use+Check+and+Modify+BAdI+for+Service+Transactions&sortBy=%22date_posted%22)
+- **[Da leggere]** [Before an AI Agent Acts in SAP S/4HANA: A Verification Boundary with RAP, SAP BTP and Lean](https://community.sap.com/t5/technology-blog-posts-by-members/before-an-ai-agent-acts-in-sap-s-4hana-a-verification-boundary-with-rap-sap/ba-p/14537986) - _SAP Community - blog dei membri_ (rilevanza 90) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Before+Agent+Acts+SAP+S%2F4HANA+Verification+Boundary+with+RAP&sortBy=%22date_posted%22)
 - **[Da leggere]** [Enterprise Portfolio and Project Management in SAP S/4HANA Cloud, Private Edition 2025 FPS2](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/enterprise-portfolio-and-project-management-in-sap-s-4hana-cloud-private/ba-p/14537571) - _SAP Community - ERP blogs_ (rilevanza 80) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Enterprise+Portfolio+and+Project+Management+SAP+S%2F4HANA+Cloud+Private&sortBy=%22date_posted%22)
 - **[Da leggere]** [Advanced Valuation in SAP S/4HANA Cloud Public Edition – Essential Information in One Place](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/advanced-valuation-in-sap-s-4hana-cloud-public-edition-essential/ba-p/14536144) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Advanced+Valuation+SAP+S%2F4HANA+Cloud+Public+Edition+Essential+Information&sortBy=%22date_posted%22)
 - **[Da leggere]** [Down Payment Invoice in SAP S/4HANA Cloud Public Edition (7S7)](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/down-payment-invoice-in-sap-s-4hana-cloud-public-edition-7s7/ba-p/14536733) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Down+Payment+Invoice+SAP+S%2F4HANA+Cloud+Public+Edition+7S7&sortBy=%22date_posted%22)
 - **[Da leggere]** [Data Quality During Product Creation with SAP Master Data Governance on S/4HANA Cloud Public Edition](https://community.sap.com/t5/technology-blog-posts-by-sap/data-quality-during-product-creation-with-sap-master-data-governance-on-s/ba-p/14536175) - _SAP Community - Technology blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Data+Quality+During+Product+Creation+with+SAP+Master+Data&sortBy=%22date_posted%22)
-- [Da monitorare] [Utilization of Accruals: Online or Offline](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/utilization-of-accruals-online-or-offline/ba-p/14537624) - _SAP Community - ERP blogs_ (rilevanza 44) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Utilization+Accruals+Online+Offline&sortBy=%22date_posted%22)
 
 ## BTP & Integrazione
 
@@ -24,7 +24,6 @@ Ultime 24h: 36 notizie (38 da leggere) da 20/21 fonti attive.
 
 - **[Da leggere]** [From Guesswork to Readiness – The Readiness Inspection and Guidance Tool for Joule Scenarios](https://community.sap.com/t5/technology-blog-posts-by-sap/from-guesswork-to-readiness-the-readiness-inspection-and-guidance-tool-for/ba-p/14532891) - _SAP Community - Technology blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Guesswork+Readiness+The+Readiness+Inspection+and+Guidance+Tool&sortBy=%22date_posted%22)
 - [Da monitorare] [Learn how to reduce AI Use Case Development cost using Joule Studio through our live webinar](https://community.sap.com/t5/technology-blog-posts-by-sap/learn-how-to-reduce-ai-use-case-development-cost-using-joule-studio-through/ba-p/14536272) - _SAP Community - Technology blogs_ (rilevanza 62) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Learn+how+reduce+Use+Case+Development+cost+using+Joule&sortBy=%22date_posted%22)
-- [Da monitorare] [From Migration to Transformation: Rethinking SAP BW in the SAP Datasphere Era](https://sapinsider.org/expert-insights/sap-bw-to-sap-datasphere-transformation) - _SAPinsider_ (rilevanza 58) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Migration+Transformation+Rethinking+SAP+the+SAP+Datasphere+Era&sortBy=%22date_posted%22)
 - [Da monitorare] [From Zero to AI-Powered Procurement: Building Your First RPT + TabPFN Anomaly Detection App](https://community.sap.com/t5/technology-blog-posts-by-sap/from-zero-to-ai-powered-procurement-building-your-first-rpt-tabpfn-anomaly/ba-p/14537180) - _SAP Community - Technology blogs_ (rilevanza 52) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Zero+AI-Powered+Procurement+Building+Your+First+RPT+TabPFN&sortBy=%22date_posted%22)
 
 ## Basis, HANA & Operations
@@ -37,7 +36,11 @@ Ultime 24h: 36 notizie (38 da leggere) da 20/21 fonti attive.
 - [Da monitorare] [SAP Business Network Selected by Pirelli to Enhance Vendor-Managed Inventory Collaboration](https://news.sap.com/2026/12/pirelli-sap-business-network-enhance-vendor-managed-inventory-collaboration) - _SAP News Center_ (rilevanza 60) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Business+Network+Selected+Pirelli+Enhance+Vendor-Managed+Inventory+Collaboration&sortBy=%22date_posted%22)
 - [Da monitorare] [Zero-Downtime Smart Factories: SAP Edge trifft auf Suse](https://e3mag.com/de/zero-downtime-smart-factories-sap-edge-trifft-auf-suse) - _E-3 Magazine (EN)_ (rilevanza 52) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Zero-Downtime+Smart+Factories+SAP+Edge+trifft+auf+Suse&sortBy=%22date_posted%22)
 
-## Security & GRC
+## Finance & Compliance
 
-- [Da monitorare] [SAP Security Patch Day – December 2026](https://securitybridge.com/blog/sap-security-patch-day-december-2026) - _SecurityBridge Blog_ (rilevanza 44) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Security+Patch+Day+December+2026&sortBy=%22date_posted%22)
+- [Da monitorare] [SAP Expands Finance Roles as AI Alters Costs, Reporting](https://erp.today/sap-expands-finance-roles-as-ai-alters-costs-reporting) - _ERP Today_ (rilevanza 54) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Expands+Finance+Roles+Alters+Costs+Reporting&sortBy=%22date_posted%22)
+
+## HR, Procurement & Travel
+
+- [Da monitorare] [Extract SAP SuccessFactors Geofence & CICO Data with UiPath – Part 1](https://community.sap.com/t5/technology-blog-posts-by-sap/extract-sap-successfactors-geofence-amp-cico-data-with-uipath-part-1/ba-p/14537876) - _SAP Community - Technology blogs_ (rilevanza 48) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Extract+SAP+SuccessFactors+Geofence+CICO+Data+with+UiPath+Part&sortBy=%22date_posted%22)
 
