@@ -1,15 +1,7 @@
-# Radar SAP - 11/12/2026
+# Radar SAP - 12/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 45 notizie (25 da leggere) da 20/21 fonti attive.
-
-## BTP & Integrazione
-
-- **[Da leggere]** [Admin Guide for SAP Document AI (Document Grounding) – SAP-managed provisioning for Joule](https://community.sap.com/t5/technology-blog-posts-by-sap/admin-guide-for-sap-document-ai-document-grounding-sap-managed-provisioning/ba-p/14539705) - _SAP Community - Technology blogs_ (rilevanza 96) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Admin+Guide+for+SAP+Document+Document+Grounding+SAP-managed+provisioning&sortBy=%22date_posted%22)
-- **[Da leggere]** [Writeback with SAP Signavio: SAP Build Process Automation, SAP Integration Suite or a Combination?](https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-sap-build-process-automation-sap-integration/ba-p/14540222) - _SAP Community - Technology blogs_ (rilevanza 96) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Writeback+with+SAP+Signavio+SAP+Build+Process+Automation+SAP&sortBy=%22date_posted%22)
-- **[Da leggere]** [Your Next Caller Won't Read the Spec: MCP on SAP BTP](https://community.sap.com/t5/technology-blog-posts-by-members/your-next-caller-won-t-read-the-spec-mcp-on-sap-btp/ba-p/14538609) - _SAP Community - blog dei membri_ (rilevanza 90) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Your+Next+Caller+Won+Read+the+Spec+MCP+SAP&sortBy=%22date_posted%22)
-- **[Da leggere]** [Writeback with SAP Signavio and SAP Integration Suite: Architecture, Implementation and Limitations](https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-and-sap-integration-suite-architecture/ba-p/14540084) - _SAP Community - Technology blogs_ (rilevanza 72) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Writeback+with+SAP+Signavio+and+SAP+Integration+Suite+Architecture&sortBy=%22date_posted%22)
-- [Da monitorare] [Figaf Weekly: Get ready for 2027: budget, AI readiness and smarter transports](https://figaf.com/figaf-weekly-get-ready-for-2027-budget-ai-readiness-and-smarter-transports) - _Figaf Blog_ (rilevanza 44) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Figaf+Weekly+Get+ready+for+2027+budget+readiness+and&sortBy=%22date_posted%22)
+Ultime 24h: 42 notizie (25 da leggere) da 19/21 fonti attive.
 
 ## S/4HANA & Clean Core
 
@@ -18,6 +10,13 @@ Ultime 24h: 45 notizie (25 da leggere) da 20/21 fonti attive.
 - **[Da leggere]** [Year-End Readiness: Is Your SAP Central Business Configuration Ready for 2027?](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/year-end-readiness-is-your-sap-central-business-configuration-ready-for/ba-p/14540169) - _SAP Community - ERP blogs_ (rilevanza 80) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Year-End+Readiness+Your+SAP+Central+Business+Configuration+Ready+for&sortBy=%22date_posted%22)
 - **[Da leggere]** [Extensibility in Advanced Variant Configuration (AVC): Five BAdIs for More Flexibility](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/extensibility-in-advanced-variant-configuration-avc-five-badis-for-more/ba-p/14535999) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Extensibility+Advanced+Variant+Configuration+AVC+Five+BAdIs+for+More&sortBy=%22date_posted%22)
 - **[Da leggere]** [SAP Maps AI Tools Across S/4HANA Migration Phases](https://erp.today/sap-maps-ai-tools-across-s-4hana-migration-phases) - _ERP Today_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Maps+Tools+Across+S%2F4HANA+Migration+Phases&sortBy=%22date_posted%22)
+
+## BTP & Integrazione
+
+- **[Da leggere]** [Admin Guide for SAP Document AI (Document Grounding) – SAP-managed provisioning for Joule](https://community.sap.com/t5/technology-blog-posts-by-sap/admin-guide-for-sap-document-ai-document-grounding-sap-managed-provisioning/ba-p/14539705) - _SAP Community - Technology blogs_ (rilevanza 96) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Admin+Guide+for+SAP+Document+Document+Grounding+SAP-managed+provisioning&sortBy=%22date_posted%22)
+- **[Da leggere]** [Writeback with SAP Signavio: SAP Build Process Automation, SAP Integration Suite or a Combination?](https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-sap-build-process-automation-sap-integration/ba-p/14540222) - _SAP Community - Technology blogs_ (rilevanza 96) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Writeback+with+SAP+Signavio+SAP+Build+Process+Automation+SAP&sortBy=%22date_posted%22)
+- **[Da leggere]** [Your Next Caller Won't Read the Spec: MCP on SAP BTP](https://community.sap.com/t5/technology-blog-posts-by-members/your-next-caller-won-t-read-the-spec-mcp-on-sap-btp/ba-p/14538609) - _SAP Community - blog dei membri_ (rilevanza 90) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Your+Next+Caller+Won+Read+the+Spec+MCP+SAP&sortBy=%22date_posted%22)
+- **[Da leggere]** [Writeback with SAP Signavio and SAP Integration Suite: Architecture, Implementation and Limitations](https://community.sap.com/t5/technology-blog-posts-by-sap/writeback-with-sap-signavio-and-sap-integration-suite-architecture/ba-p/14540084) - _SAP Community - Technology blogs_ (rilevanza 72) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Writeback+with+SAP+Signavio+and+SAP+Integration+Suite+Architecture&sortBy=%22date_posted%22)
 
 ## AI, Dati & Analytics
 
@@ -40,4 +39,8 @@ Ultime 24h: 45 notizie (25 da leggere) da 20/21 fonti attive.
 ## Supply Chain & Logistica
 
 - [Da monitorare] [L’AI nella supply chain: perché il vero problema non è la tecnologia](https://news.sap.com/italy/2026/12/lai-nella-supply-chain-perche-il-vero-problema-non-e-la-tecnologia) - _SAP News Italia_ (rilevanza 44) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=nella+supply+chain+perch%C3%A9+vero+problema+non+tecnologia&sortBy=%22date_posted%22)
+
+## Altro / Ecosistema
+
+- [Da monitorare] [SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise](https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise) - _SAP News Center_ (rilevanza 40) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Wins+TrustRadius+Buyer+Choice+2027+Unveiling+the+SAP&sortBy=%22date_posted%22)
 
