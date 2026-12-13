@@ -1,23 +1,20 @@
-# Radar SAP - 12/12/2026
+# Radar SAP - 13/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 6 notizie (22 da leggere) da 20/21 fonti attive.
-
-## Basis, HANA & Operations
-
-- [Da monitorare] [Shared Memory Across AI Coding Agents with SAP Agent Memory Service](https://community.sap.com/t5/technology-blog-posts-by-sap/shared-memory-across-ai-coding-agents-with-sap-agent-memory-service/ba-p/14540464) - _SAP Community - Technology blogs_ (rilevanza 56) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Shared+Memory+Across+Coding+Agents+with+SAP+Agent+Memory&sortBy=%22date_posted%22)
-- [Da monitorare] [The field is in the table but not in my Fiori app: how I traced where it gets lost](https://community.sap.com/t5/technology-blog-posts-by-members/the-field-is-in-the-table-but-not-in-my-fiori-app-how-i-traced-where-it/ba-p/14540600) - _SAP Community - blog dei membri_ (rilevanza 40) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=The+field+the+table+but+not+Fiori+app+how&sortBy=%22date_posted%22)
+Ultime 24h: 6 notizie (21 da leggere) da 20/21 fonti attive.
 
 ## Altro / Ecosistema
 
--  [CAP service handlers: before, on and after in Node.js and when to use each](https://community.sap.com/t5/technology-blog-posts-by-members/cap-service-handlers-before-on-and-after-in-node-js-and-when-to-use-each/ba-p/14540471) - _SAP Community - blog dei membri_ (rilevanza 28) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=CAP+service+handlers+before+and+after+Node.js+and+when&sortBy=%22date_posted%22)
--  [RAP determinations vs validations: when each runs and what each is for](https://community.sap.com/t5/technology-blog-posts-by-members/rap-determinations-vs-validations-when-each-runs-and-what-each-is-for/ba-p/14540470) - _SAP Community - blog dei membri_ (rilevanza 20) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=RAP+determinations+validations+when+each+runs+and+what+each&sortBy=%22date_posted%22)
+-  [CAP input validation: what @mandatory, @assert.range, @assert.format and @assert.target really check](https://community.sap.com/t5/technology-blog-posts-by-members/cap-input-validation-what-mandatory-assert-range-assert-format-and-assert/ba-p/14540778) - _SAP Community - blog dei membri_ (rilevanza 28) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=CAP+input+validation+what+mandatory+assert.range+assert.format+and+assert.target&sortBy=%22date_posted%22)
+-  [Discover your Value](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/discover-your-value/ba-p/14540725) - _SAP Community - ERP blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Discover+your+Value&sortBy=%22date_posted%22)
+-  [RAP draft handling: what Edit, Prepare, Activate, Discard and Resume actually do](https://community.sap.com/t5/technology-blog-posts-by-members/rap-draft-handling-what-edit-prepare-activate-discard-and-resume-actually/ba-p/14540777) - _SAP Community - blog dei membri_ (rilevanza 20) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=RAP+draft+handling+what+Edit+Prepare+Activate+Discard+and&sortBy=%22date_posted%22)
 
-## S/4HANA & Clean Core
+## AI, Dati & Analytics
 
-- **[Da leggere]** [Extensibility in Advanced Variant Configuration (AVC): Five BAdIs for More Flexibility](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/extensibility-in-advanced-variant-configuration-avc-five-badis-for-more/ba-p/14535999) - _SAP Community - ERP blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Extensibility+Advanced+Variant+Configuration+AVC+Five+BAdIs+for+More&sortBy=%22date_posted%22)
+- [Da monitorare] [SAP Business AI FinOps -Part 2: Designing the FinOps Dashboard](https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-ai-finops-part-2-designing-the-finops-dashboard/ba-p/14522125) - _SAP Community - blog dei membri_ (rilevanza 48) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Business+FinOps+-Part+Designing+the+FinOps+Dashboard&sortBy=%22date_posted%22)
+- [Da monitorare] [Everything about SAP Business AI FinOps](https://community.sap.com/t5/technology-blog-posts-by-members/everything-about-sap-business-ai-finops/ba-p/14540526) - _SAP Community - blog dei membri_ (rilevanza 46) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Everything+about+SAP+Business+FinOps&sortBy=%22date_posted%22)
 
-## Finance & Compliance
+## Basis, HANA & Operations
 
-- [Da monitorare] [SAP Business AI FinOps: Designing a Financial Dashboard - Part 1](https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-ai-finops-designing-a-financial-dashboard-part-1/ba-p/14522125) - _SAP Community - blog dei membri_ (rilevanza 50) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Business+FinOps+Designing+Financial+Dashboard+Part&sortBy=%22date_posted%22)
+- [Da monitorare] [Practical Machine Learning with SAP HANA](https://community.sap.com/t5/technology-blog-posts-by-members/practical-machine-learning-with-sap-hana/ba-p/14540675) - _SAP Community - blog dei membri_ (rilevanza 50) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Practical+Machine+Learning+with+SAP+HANA&sortBy=%22date_posted%22)
 
