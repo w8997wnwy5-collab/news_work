@@ -1,7 +1,7 @@
 # Radar SAP - 13/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 6 notizie (21 da leggere) da 20/21 fonti attive.
+Ultime 24h: 8 notizie (22 da leggere) da 20/21 fonti attive.
 
 ## Altro / Ecosistema
 
@@ -13,6 +13,14 @@ Ultime 24h: 6 notizie (21 da leggere) da 20/21 fonti attive.
 
 - [Da monitorare] [SAP Business AI FinOps -Part 2: Designing the FinOps Dashboard](https://community.sap.com/t5/technology-blog-posts-by-members/sap-business-ai-finops-part-2-designing-the-finops-dashboard/ba-p/14522125) - _SAP Community - blog dei membri_ (rilevanza 48) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Business+FinOps+-Part+Designing+the+FinOps+Dashboard&sortBy=%22date_posted%22)
 - [Da monitorare] [Everything about SAP Business AI FinOps](https://community.sap.com/t5/technology-blog-posts-by-members/everything-about-sap-business-ai-finops/ba-p/14540526) - _SAP Community - blog dei membri_ (rilevanza 46) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Everything+about+SAP+Business+FinOps&sortBy=%22date_posted%22)
+
+## S/4HANA & Clean Core
+
+- **[Da leggere]** [S/4HANA Accounting Modernization: A Real-World Transformation Journey](https://community.sap.com/t5/technology-blog-posts-by-sap/s-4hana-accounting-modernization-a-real-world-transformation-journey/ba-p/14540633) - _SAP Community - Technology blogs_ (rilevanza 80) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=S%2F4HANA+Accounting+Modernization+Real-World+Transformation+Journey&sortBy=%22date_posted%22)
+
+## BTP & Integrazione
+
+- [Da monitorare] [Why Doesn't My App Appear as a Default Link? Navigation in Multidimensional Analysis Reports](https://community.sap.com/t5/technology-blog-posts-by-members/why-doesn-t-my-app-appear-as-a-default-link-navigation-in-multidimensional/ba-p/14540833) - _SAP Community - blog dei membri_ (rilevanza 64) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Why+Doesn+App+Appear+Default+Link+Navigation+Multidimensional+Analysis&sortBy=%22date_posted%22)
 
 ## Basis, HANA & Operations
 
