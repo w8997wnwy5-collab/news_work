@@ -1,7 +1,7 @@
 # Radar SAP - 16/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 39 notizie (30 da leggere) da 20/21 fonti attive.
+Ultime 24h: 39 notizie (30 da leggere) da 19/21 fonti attive.
 
 ## S/4HANA & Clean Core
 
