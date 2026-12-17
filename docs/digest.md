@@ -1,14 +1,13 @@
 # Radar SAP - 17/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 40 notizie (32 da leggere) da 19/21 fonti attive.
+Ultime 24h: 38 notizie (32 da leggere) da 20/21 fonti attive.
 
 ## AI, Dati & Analytics
 
 - **[Da leggere]** [Guidance for Transition to SAP’s New UX: Joule Work and SAP Fiori – Part 2](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/guidance-for-transition-to-sap-s-new-ux-joule-work-and-sap-fiori-part-2/ba-p/14539770) - _SAP Community - ERP blogs_ (rilevanza 88) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Guidance+for+Transition+SAP+New+Joule+Work+and+SAP&sortBy=%22date_posted%22)
 - **[Da leggere]** [Agentic AI on BTP: Your Agents in SAP Joule Work](https://community.sap.com/t5/technology-blog-posts-by-members/agentic-ai-on-btp-your-agents-in-sap-joule-work/ba-p/14543665) - _SAP Community - blog dei membri_ (rilevanza 86) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Agentic+BTP+Your+Agents+SAP+Joule+Work&sortBy=%22date_posted%22)
 - **[Da leggere]** [January Expert-guided Implementation Sessions: Joule, Agentic AI and SAP Build](https://community.sap.com/t5/technology-blog-posts-by-sap/january-expert-guided-implementation-sessions-joule-agentic-ai-and-sap/ba-p/14543790) - _SAP Community - Technology blogs_ (rilevanza 84) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=January+Expert-guided+Implementation+Sessions+Joule+Agentic+and+SAP+Build&sortBy=%22date_posted%22)
-- **[Da leggere]** [One Use Case, Three Ways to Build a Joule Agent – Part 2: A pro-code agent via A2A](https://community.sap.com/t5/technology-blog-posts-by-members/one-use-case-three-ways-to-build-a-joule-agent-part-2-a-pro-code-agent-via/ba-p/14540427) - _SAP Community - blog dei membri_ (rilevanza 78) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=One+Use+Case+Three+Ways+Build+Joule+Agent+Part&sortBy=%22date_posted%22)
 - [Da monitorare] [The Main Three Use Cases of Business Data Cloud for SAP’s Autonomous Suite (Blog 2/3)](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/the-main-three-use-cases-of-business-data-cloud-for-sap-s-autonomous-suite/ba-p/14543131) - _SAP Community - ERP blogs_ (rilevanza 56) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=The+Main+Three+Use+Cases+Business+Data+Cloud+for&sortBy=%22date_posted%22)
 - [Da monitorare] [Physical AI integration with Context & Reason capabilities of SAP Business AI Platform](https://community.sap.com/t5/technology-blog-posts-by-sap/physical-ai-integration-with-context-amp-reason-capabilities-of-sap/ba-p/14543226) - _SAP Community - Technology blogs_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Physical+integration+with+Context+Reason+capabilities+SAP+Business+Platform&sortBy=%22date_posted%22)
 
@@ -28,13 +27,10 @@ Ultime 24h: 40 notizie (32 da leggere) da 19/21 fonti attive.
 
 ## Basis, HANA & Operations
 
+- [Da monitorare] [Smarter Alerting in Health Monitoring with Dynamic Thresholds in SAP Cloud ALM for Operations](https://community.sap.com/t5/technology-blog-posts-by-sap/smarter-alerting-in-health-monitoring-with-dynamic-thresholds-in-sap-cloud/ba-p/14543957) - _SAP Community - Technology blogs_ (rilevanza 56) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Smarter+Alerting+Health+Monitoring+with+Dynamic+Thresholds+SAP+Cloud&sortBy=%22date_posted%22)
 - [Da monitorare] [Introducing Multitenancy in SAP HANA Cloud Knowledge Graph Engine](https://community.sap.com/t5/technology-blog-posts-by-sap/introducing-multitenancy-in-sap-hana-cloud-knowledge-graph-engine/ba-p/14531058) - _SAP Community - Technology blogs_ (rilevanza 56) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Introducing+Multitenancy+SAP+HANA+Cloud+Knowledge+Graph+Engine&sortBy=%22date_posted%22)
+- [Da monitorare] [SAP Cloud ALM Best Practice: Structuring a Global Template Rollout](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-best-practice-structuring-a-global-template-rollout/ba-p/14543997) - _SAP Community - Technology blogs_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Cloud+ALM+Best+Practice+Structuring+Global+Template+Rollout&sortBy=%22date_posted%22)
 -  [Autonomous Enterprise: Vision oder Option?](https://e3mag.com/de/autonomous-enterprise-vision-oder-option) - _E-3 Magazine (EN)_ (rilevanza 38) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Autonomous+Enterprise+Vision+oder+Option&sortBy=%22date_posted%22)
-
-## Security & GRC
-
-- [Da monitorare] [Onapsis Reports Attempts to Exploit Critical SAP Login Flaw](https://sapinsider.org/articles/onapsis-sap-saml-login-flaw-exploit-attempts) - _SAPinsider_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Onapsis+Reports+Attempts+Exploit+Critical+SAP+Login+Flaw&sortBy=%22date_posted%22)
--  [Auditing to Different Locations in SAP Adaptive Server Enterprise (ASE)](https://community.sap.com/t5/technology-blog-posts-by-sap/auditing-to-different-locations-in-sap-adaptive-server-enterprise-ase/ba-p/14543940) - _SAP Community - Technology blogs_ (rilevanza 36) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Auditing+Different+Locations+SAP+Adaptive+Server+Enterprise+ASE&sortBy=%22date_posted%22)
 
 ## Finance & Compliance
 
@@ -43,4 +39,8 @@ Ultime 24h: 40 notizie (32 da leggere) da 19/21 fonti attive.
 ## HR, Procurement & Travel
 
 - [Da monitorare] [SAP Concur Data Shows Control Gaps in Smaller Expense Programs](https://sapinsider.org/articles/sap-concur-expense-control-gaps) - _SAPinsider_ (rilevanza 54) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Concur+Data+Shows+Control+Gaps+Smaller+Expense+Programs&sortBy=%22date_posted%22)
+
+## Security & GRC
+
+- [Da monitorare] [Onapsis Reports Attempts to Exploit Critical SAP Login Flaw](https://sapinsider.org/articles/onapsis-sap-saml-login-flaw-exploit-attempts) - _SAPinsider_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Onapsis+Reports+Attempts+Exploit+Critical+SAP+Login+Flaw&sortBy=%22date_posted%22)
 
