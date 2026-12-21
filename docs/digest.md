@@ -1,17 +1,35 @@
-# Radar SAP - 20/12/2026
+# Radar SAP - 21/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 3 notizie (32 da leggere) da 20/21 fonti attive.
+Ultime 24h: 15 notizie (32 da leggere) da 20/21 fonti attive.
+
+## BTP & Integrazione
+
+- **[Da leggere]** [From Sample to Schema in Minutes: XSD Studio in iFlowScope v1.0.1 for SAP Cloud Integration](https://community.sap.com/t5/technology-blog-posts-by-members/from-sample-to-schema-in-minutes-xsd-studio-in-iflowscope-v1-0-1-for-sap/ba-p/14536411) - _SAP Community - blog dei membri_ (rilevanza 90) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Sample+Schema+Minutes+XSD+Studio+iFlowScope+v1.0.1+for&sortBy=%22date_posted%22)
+- **[Da leggere]** [Bring Instant Clarity to SAP Cloud Integration with iFlowScope v1.0.2, your Companion for SAP CPI](https://community.sap.com/t5/technology-blog-posts-by-members/bring-instant-clarity-to-sap-cloud-integration-with-iflowscope-v1-0-2-your/ba-p/14536393) - _SAP Community - blog dei membri_ (rilevanza 80) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Bring+Instant+Clarity+SAP+Cloud+Integration+with+iFlowScope+v1.0.2&sortBy=%22date_posted%22)
+- [Da monitorare] [Introducing SAP-Managed Resource Management in SAP Project and Resource Management](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/introducing-sap-managed-resource-management-in-sap-project-and-resource/ba-p/14545459) - _SAP Community - ERP blogs_ (rilevanza 68) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Introducing+SAP-Managed+Resource+Management+SAP+Project+and+Resource+Management&sortBy=%22date_posted%22)
+- [Da monitorare] [See the Whole Flow, Ship the Docs: Process Tracking and One-Click Documentation in iFlowScope](https://community.sap.com/t5/technology-blog-posts-by-members/see-the-whole-flow-ship-the-docs-process-tracking-and-one-click/ba-p/14536438) - _SAP Community - blog dei membri_ (rilevanza 44) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=See+the+Whole+Flow+Ship+the+Docs+Process+Tracking&sortBy=%22date_posted%22)
+-  [Enabling Draft in SAP CAP with @odata.draft.enabled: What You Get and What to Watch](https://community.sap.com/t5/technology-blog-posts-by-members/enabling-draft-in-sap-cap-with-odata-draft-enabled-what-you-get-and-what-to/ba-p/14545486) - _SAP Community - blog dei membri_ (rilevanza 36) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Enabling+Draft+SAP+CAP+with+odata.draft.enabled+What+You+Get&sortBy=%22date_posted%22)
+
+## Altro / Ecosistema
+
+-  [SAP Customer Experience 2026: The Year Autonomous CX Arrived](https://news.sap.com/2026/12/sap-customer-experience-2026-year-autonomous-cx-arrived) - _SAP News Center_ (rilevanza 30) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Customer+Experience+2026+The+Year+Autonomous+Arrived&sortBy=%22date_posted%22)
+-  [The behavior when you delete a timesheet entry which has error for CO posting](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/the-behavior-when-you-delete-a-timesheet-entry-which-has-error-for-co/ba-p/14545522) - _SAP Community - ERP blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=The+behavior+when+you+delete+timesheet+entry+which+has&sortBy=%22date_posted%22)
+-  [Besetzt heißt nicht befähigt: Wie Skills die operative Leistungsfähigkeit eines Unternehmens bestimmen](https://e3mag.com/de/besetzt-heisst-nicht-befaehigt-wie-skills-die-operative-leistungsfaehigkeit-eines-unternehmens-bestimmen) - _E-3 Magazine (EN)_ (rilevanza 22) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Besetzt+hei%C3%9Ft+nicht+bef%C3%A4higt+Wie+Skills+die+operative+Leistungsf%C3%A4higkeit&sortBy=%22date_posted%22)
+-  [Geschäftsklima in der Digitalwirtschaft verbessert sich](https://e3mag.com/de/geschaeftsklima-in-der-digitalwirtschaft-verbessert-sich) - _E-3 Magazine (EN)_ (rilevanza 22) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Gesch%C3%A4ftsklima+der+Digitalwirtschaft+verbessert+sich&sortBy=%22date_posted%22)
+-  [iFlowScope v1.0.1: Step-by-Step Setup, Non-Prod Guardrails & AI Plugin Configuration Guide](https://community.sap.com/t5/technology-blog-posts-by-members/iflowscope-v1-0-1-step-by-step-setup-non-prod-guardrails-amp-ai-plugin/ba-p/14536408) - _SAP Community - blog dei membri_ (rilevanza 20) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=iFlowScope+v1.0.1+Step-by-Step+Setup+Non-Prod+Guardrails+Plugin+Configuration+Guide&sortBy=%22date_posted%22)
 
 ## S/4HANA & Clean Core
 
-- **[Da leggere]** [SAP Cloud ERP (S/4HANA Cloud Public Edition) 2608 亮点前瞻：重估实际成本率 (Revaluate Actual Cost Rates)](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/sap-cloud-erp-s-4hana-cloud-public-edition-2608-%E4%BA%AE%E7%82%B9%E5%89%8D%E7%9E%BB-%E9%87%8D%E4%BC%B0%E5%AE%9E%E9%99%85%E6%88%90%E6%9C%AC%E7%8E%87-revaluate/ba-p/14545264) - _SAP Community - ERP blogs_ (rilevanza 74) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Cloud+ERP+S%2F4HANA+Cloud+Public+Edition+2608+%E4%BA%AE%E7%82%B9%E5%89%8D%E7%9E%BB&sortBy=%22date_posted%22)
-
-## AI, Dati & Analytics
-
-- [Da monitorare] [Extending SAP-Standard Joule Agents: An Introduction to Agent Extensibility](https://community.sap.com/t5/technology-blog-posts-by-sap/extending-sap-standard-joule-agents-an-introduction-to-agent-extensibility/ba-p/14545167) - _SAP Community - Technology blogs_ (rilevanza 62) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Extending+SAP-Standard+Joule+Agents+Introduction+Agent+Extensibility&sortBy=%22date_posted%22)
+- **[Da leggere]** [Standard and Customer Validations in the Production Order Release Process in SAP S/4HANA](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/standard-and-customer-validations-in-the-production-order-release-process/ba-p/14545663) - _SAP Community - ERP blogs_ (rilevanza 80) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Standard+and+Customer+Validations+the+Production+Order+Release+Process&sortBy=%22date_posted%22)
+- **[Da leggere]** [Centralized OData V4 API Error Monitoring in SAP S/4HANA Using SAP Application Interface Framework](https://community.sap.com/t5/technology-blog-posts-by-members/centralized-odata-v4-api-error-monitoring-in-sap-s-4hana-using-sap/ba-p/14538979) - _SAP Community - blog dei membri_ (rilevanza 74) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Centralized+OData+API+Error+Monitoring+SAP+S%2F4HANA+Using+SAP&sortBy=%22date_posted%22)
 
 ## Basis, HANA & Operations
 
-- [Da monitorare] [SAP Cloud ALM - What´s Coming Next about Features](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-what-s-coming-next-about-features/ba-p/14545178) - _SAP Community - Technology blogs_ (rilevanza 42) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Cloud+ALM+What+Coming+Next+about+Features&sortBy=%22date_posted%22)
+- [Da monitorare] [Consolidating Your Daily SAP ABAP Diagnostics with CoreScope v1.0.3, your Companion for SAP ABAP](https://community.sap.com/t5/technology-blog-posts-by-members/consolidating-your-daily-sap-abap-diagnostics-with-corescope-v1-0-3-your/ba-p/14545376) - _SAP Community - blog dei membri_ (rilevanza 40) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Consolidating+Your+Daily+SAP+ABAP+Diagnostics+with+CoreScope+v1.0.3&sortBy=%22date_posted%22)
+-  [RAP Value Helps with @Consumption.valueHelpDefinition: A Practical Guide](https://community.sap.com/t5/technology-blog-posts-by-members/rap-value-helps-with-consumption-valuehelpdefinition-a-practical-guide/ba-p/14545484) - _SAP Community - blog dei membri_ (rilevanza 30) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=RAP+Value+Helps+with+Consumption.valueHelpDefinition+Practical+Guide&sortBy=%22date_posted%22)
+
+## HR, Procurement & Travel
+
+- [Da monitorare] [Calling a Joule Agent from watsonx Orchestrate with SAP Agent Gateway and A2A](https://community.sap.com/t5/technology-blog-posts-by-members/calling-a-joule-agent-from-watsonx-orchestrate-with-sap-agent-gateway-and/ba-p/14544460) - _SAP Community - blog dei membri_ (rilevanza 64) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Calling+Joule+Agent+from+watsonx+Orchestrate+with+SAP+Agent&sortBy=%22date_posted%22)
 
