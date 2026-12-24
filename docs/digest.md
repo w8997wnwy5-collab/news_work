@@ -1,7 +1,7 @@
 # Radar SAP - 24/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 22 notizie (29 da leggere) da 20/21 fonti attive.
+Ultime 24h: 23 notizie (29 da leggere) da 20/21 fonti attive.
 
 ## S/4HANA & Clean Core
 
@@ -20,21 +20,21 @@ Ultime 24h: 22 notizie (29 da leggere) da 20/21 fonti attive.
 - **[Da leggere]** [Reusing SAP ECC OData Services in SAP Build Process Automation and Integrating with SAP BWZ](https://community.sap.com/t5/technology-blog-posts-by-members/reusing-sap-ecc-odata-services-in-sap-build-process-automation-and/ba-p/14547535) - _SAP Community - blog dei membri_ (rilevanza 74) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Reusing+SAP+ECC+OData+Services+SAP+Build+Process+Automation&sortBy=%22date_posted%22)
 -  [SAP CI/CD + CTMS, Part 3: The pipeline itself, taken apart](https://community.sap.com/t5/technology-blog-posts-by-members/sap-ci-cd-ctms-part-3-the-pipeline-itself-taken-apart/ba-p/14547355) - _SAP Community - blog dei membri_ (rilevanza 32) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+CI%2FCD+CTMS+Part+The+pipeline+itself+taken+apart&sortBy=%22date_posted%22)
 
+## Altro / Ecosistema
+
+-  [One GitHub Repository, Multiple PPMS SCVs - Branch-Level Mapping in Hyperspace Explained](https://community.sap.com/t5/technology-blog-posts-by-sap/one-github-repository-multiple-ppms-scvs-branch-level-mapping-in-hyperspace/ba-p/14547581) - _SAP Community - Technology blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=One+GitHub+Repository+Multiple+PPMS+SCVs+Branch-Level+Mapping+Hyperspace&sortBy=%22date_posted%22)
+-  [From Mandated Use to Strategic Leverage: A Six-Stage AI Maturity Model](https://community.sap.com/t5/technology-blog-posts-by-sap/from-mandated-use-to-strategic-leverage-a-six-stage-ai-maturity-model/ba-p/14547414) - _SAP Community - Technology blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Mandated+Use+Strategic+Leverage+Six-Stage+Maturity+Model&sortBy=%22date_posted%22)
+-  [Advanced Intercompany Consignment Fill-Up Now Supported in Event-Based Revenue Recognition](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/advanced-intercompany-consignment-fill-up-now-supported-in-event-based/ba-p/14547184) - _SAP Community - ERP blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Advanced+Intercompany+Consignment+Fill-Up+Now+Supported+Event-Based+Revenue+Recognition&sortBy=%22date_posted%22)
+
 ## AI, Dati & Analytics
 
 - **[Da leggere]** [One Use Case, Three Ways to Build a Joule Agent – Part 3: The new Joule Studio](https://community.sap.com/t5/technology-blog-posts-by-members/one-use-case-three-ways-to-build-a-joule-agent-part-3-the-new-joule-studio/ba-p/14545491) - _SAP Community - blog dei membri_ (rilevanza 78) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=One+Use+Case+Three+Ways+Build+Joule+Agent+Part&sortBy=%22date_posted%22)
-- [Da monitorare] [SAP ECC and SAP Datasphere: Data Integration Without SLT — Federation, Replication in 2026](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-ecc-and-sap-datasphere-data-integration-without-slt-federation/ba-p/14547295) - _SAP Community - Technology blogs_ (rilevanza 68) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+ECC+and+SAP+Datasphere+Data+Integration+Without+SLT&sortBy=%22date_posted%22)
 - [Da monitorare] [SAP’s Free Joule Studio Runtime Ends in December as AI Units Meter Its Agents](https://erp.today/sap-free-joule-studio-runtime-ends-december-ai-units) - _ERP Today_ (rilevanza 58) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Free+Joule+Studio+Runtime+Ends+December+Units+Meter&sortBy=%22date_posted%22)
 
 ## Basis, HANA & Operations
 
 - [Da monitorare] [What’s New in SAP HANA Cloud – December 2026](https://community.sap.com/t5/technology-blog-posts-by-sap/what-s-new-in-sap-hana-cloud-december-2026/ba-p/14547252) - _SAP Community - Technology blogs_ (rilevanza 56) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=What+New+SAP+HANA+Cloud+December+2026&sortBy=%22date_posted%22)
 - [Da monitorare] [SAP Cloud ALM Integration with GLPI: Turning Health Monitoring Alerts into Tickets](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-cloud-alm-integration-with-glpi-turning-health-monitoring-alerts-into/ba-p/14546315) - _SAP Community - Technology blogs_ (rilevanza 52) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Cloud+ALM+Integration+with+GLPI+Turning+Health+Monitoring&sortBy=%22date_posted%22)
-
-## Altro / Ecosistema
-
--  [One GitHub Repository, Multiple PPMS SCVs - Branch-Level Mapping in Hyperspace Explained](https://community.sap.com/t5/technology-blog-posts-by-sap/one-github-repository-multiple-ppms-scvs-branch-level-mapping-in-hyperspace/ba-p/14547581) - _SAP Community - Technology blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=One+GitHub+Repository+Multiple+PPMS+SCVs+Branch-Level+Mapping+Hyperspace&sortBy=%22date_posted%22)
--  [From Mandated Use to Strategic Leverage: A Six-Stage AI Maturity Model](https://community.sap.com/t5/technology-blog-posts-by-sap/from-mandated-use-to-strategic-leverage-a-six-stage-ai-maturity-model/ba-p/14547414) - _SAP Community - Technology blogs_ (rilevanza 26) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=From+Mandated+Use+Strategic+Leverage+Six-Stage+Maturity+Model&sortBy=%22date_posted%22)
 
 ## Finance & Compliance
 
