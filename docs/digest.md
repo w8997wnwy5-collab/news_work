@@ -1,19 +1,17 @@
-# Radar SAP - 25/12/2026
+# Radar SAP - 26/12/2026
 
 Profilo: S/4HANA Private Cloud / On-premise + SAP BTP & Integration Suite
-Ultime 24h: 5 notizie (23 da leggere) da 20/21 fonti attive.
+Ultime 24h: 3 notizie (21 da leggere) da 20/21 fonti attive.
+
+## AI, Dati & Analytics
+
+- **[Da leggere]** [SAP Joule: The Guide to SAP's AI — Versions and Capabilities](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-joule-the-guide-to-sap-s-ai-versions-and-capabilities/ba-p/14547982) - _SAP Community - Technology blogs_ (rilevanza 70) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Joule+The+Guide+SAP+Versions+and+Capabilities&sortBy=%22date_posted%22)
+
+## Finance & Compliance
+
+- [Da monitorare] [How to limit Plant field in "Manage Project Demand" app?](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/how-to-limit-plant-field-in-quot-manage-project-demand-quot-app/ba-p/14547896) - _SAP Community - ERP blogs_ (rilevanza 50) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=How+limit+Plant+field+Manage+Project+Demand+app&sortBy=%22date_posted%22)
 
 ## Altro / Ecosistema
 
--  [Marktmacht killt Innovation](https://e3mag.com/de/marktmacht-killt-innovation) - _E-3 Magazine (EN)_ (rilevanza 22) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Marktmacht+killt+Innovation&sortBy=%22date_posted%22)
--  [SAP Disaster Recovery (DR) on GCP – Building App Servers from Scratch and Saving Costs](https://community.sap.com/t5/technology-blog-posts-by-members/sap-disaster-recovery-dr-on-gcp-building-app-servers-from-scratch-and/ba-p/14547424) - _SAP Community - blog dei membri_ (rilevanza 20) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+Disaster+Recovery+GCP+Building+App+Servers+from+Scratch&sortBy=%22date_posted%22)
--  [SAP CI/CD + CTMS, Part 4: Node settings and the role behind each button](https://community.sap.com/t5/technology-blog-posts-by-members/sap-ci-cd-ctms-part-4-node-settings-and-the-role-behind-each-button/ba-p/14547732) - _SAP Community - blog dei membri_ (rilevanza 20) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+CI%2FCD+CTMS+Part+Node+settings+and+the+role&sortBy=%22date_posted%22)
-
-## Basis, HANA & Operations
-
-- [Da monitorare] [Enable SAP Cloud ALM Monitoring for SAP Web Dispatcher](https://community.sap.com/t5/technology-blog-posts-by-members/enable-sap-cloud-alm-monitoring-for-sap-web-dispatcher/ba-p/14547696) - _SAP Community - blog dei membri_ (rilevanza 50) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Enable+SAP+Cloud+ALM+Monitoring+for+SAP+Web+Dispatcher&sortBy=%22date_posted%22)
-
-## BTP & Integrazione
-
--  [SAP CI/CD + CTMS, Part 3: The pipeline itself, taken apart](https://community.sap.com/t5/technology-blog-posts-by-members/sap-ci-cd-ctms-part-3-the-pipeline-itself-taken-apart/ba-p/14547355) - _SAP Community - blog dei membri_ (rilevanza 32) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=SAP+CI%2FCD+CTMS+Part+The+pipeline+itself+taken+apart&sortBy=%22date_posted%22)
+-  [Breach Notification – Public Statement 12.25.2026](https://www.serrala.com/news/breach-notification-public-statement-12-25-2026) - _Serrala Blog_ (rilevanza 18) - [post LinkedIn](https://www.linkedin.com/search/results/content/?keywords=Breach+Notification+Public+Statement+12.25.2026&sortBy=%22date_posted%22)
 
